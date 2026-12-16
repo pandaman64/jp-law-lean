@@ -134,4 +134,47 @@ def itemsBefore (t : Tree) (k : List Nat) (pn : Nat) (ik : List Nat) : Option Na
 def itemCount (t : Tree) (k : List Nat) (pn : Nat) : Nat :=
   ((findParaIn t k pn).map (fun p => p.items.length)).getD 0
 
+/-- 条番号の先頭が `n` 未満。空の番号は未満とみなす -/
+def headBelow (n : Nat) (xs : List Nat) : Bool :=
+  match xs with
+  | [] => true
+  | x :: _ => x < n
+
+/-- 木のどの条も、開始・終了の条番号の先頭が `n` 未満 -/
+def treeBelow (n : Nat) (t : Tree) : Bool :=
+  t.all fun a => headBelow n a.lo && headBelow n a.hi
+
+theorem lexLe_hi_false {n : Nat} {k hi : List Nat}
+    (hk : headBelow n k = false) (hh : headBelow n hi = true) : lexLe k hi = false := by
+  cases k with
+  | nil => simp [headBelow] at hk
+  | cons x xs =>
+    cases hi with
+    | nil => rfl
+    | cons y ys =>
+      simp [headBelow] at hk hh
+      have hy : y < n := by simpa using hh
+      have hx : ¬ x < n := by simpa using hk
+      have hlt : ¬ x < y := fun h => hx (Nat.lt_trans h hy)
+      have heq : x ≠ y := fun h => hx (h ▸ hy)
+      simp [lexLe, hlt, heq]
+
+theorem findArt_none_of_treeBelow {n : Nat} {t : Tree} {k : List Nat}
+    (ht : treeBelow n t = true) (hk : headBelow n k = false) : findArt t k = none := by
+  induction t with
+  | nil => rfl
+  | cons a t ih =>
+    simp only [treeBelow, List.all_cons, Bool.and_eq_true] at ht
+    have hhi : headBelow n a.hi = true := ht.1.2
+    have ht' : treeBelow n t = true := by simpa [treeBelow] using ht.2
+    have hnot : lexLe k a.hi = false := lexLe_hi_false hk hhi
+    unfold findArt
+    rw [List.find?_cons_of_neg (by simp [hnot])]
+    exact ih ht'
+
+/-- 条番号の先頭が `n` 以上の参照は、どの条も `n` 未満の木には存在しない -/
+theorem resolve_above {n : Nat} {t : Tree} {k : Key}
+    (ht : treeBelow n t = true) (hk : headBelow n k.art = false) : resolve t k = .missingArticle := by
+  simp [resolve, findArt_none_of_treeBelow ht hk]
+
 end JpLaw
