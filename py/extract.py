@@ -274,7 +274,7 @@ def classify_prefix(text, start, ctx):
             break
     if best:
         kind, name, L = best
-        # 「沖縄の刑事詴訟法」の「の」は境界なので、接尾辞の現行法に吸収される。
+        # 「沖縄の刑事訴訟法」の「の」は境界なので、接尾辞の現行法に吸収される。
         # 復帰前の立法はこのデータセットに無く、同名の現行法の欠落ではない。
         if seg[:-L].endswith("沖縄の"):
             return ("unknown_external", "okinawa:" + name)
