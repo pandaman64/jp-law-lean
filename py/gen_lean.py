@@ -214,10 +214,34 @@ def main():
     for lid, r in noante:
         noante_by_src[lid].append(r)
 
+    def art_head(target):
+        head = target.split("/")[0].split("_")[0]
+        return int(head) if head else 0
+
+    max_head = {}
+
+    def tree_max_head(law, which):
+        key = (law, which)
+        if key not in max_head:
+            tr = laws[law]["tree"] if which == "main" else (laws[law].get("suppl_tree") or [])
+            m = 0
+            for a in tr:
+                for xs in (a["lo"], a["hi"]):
+                    if xs:
+                        m = max(m, xs[0])
+            max_head[key] = m
+        return max_head[key]
+
+    def fast_missing(law, which, r):
+        """条番号を +10000 した不存在は、木がすべて 10000 未満なら 1 回の decide にまとめる"""
+        return (r["status"] == "missing_article" and art_head(r["target"]) >= 10000
+                and law in laws and tree_max_head(law, which) < 10000)
+
     index = {"positive": {}, "positive_alt": {}, "negative": [], "noante": [], "noante_unproven": []}
     ref_groups = {}
     check_modules = []
     total_pos = total_alt = 0
+    fast = {}  # (law, which) → 定理の材料
     for mi in range(0, len(ids), SRC_PER_MODULE):
         mname = f"C{mi // SRC_PER_MODULE:03d}"
         check_modules.append(mname)
@@ -244,14 +268,16 @@ def main():
                     continue
                 thm = f"fail_{lid}_{h8(law, which, r['target'], r['status'])}"
                 if thm in neg:
-                    if r["loc"] not in neg[thm]["locs"]:
-                        neg[thm]["locs"].append(r["loc"])
+                    continue
+                entry = {"thm": thm, "tgt": law, "which": which,
+                         "target": r["target"], "status": r["status"]}
+                neg[thm] = entry
+                if fast_missing(law, which, r):
+                    fast.setdefault((law, which), []).append(entry)
                     continue
                 deps.add(data_mod[law])
-                neg[thm] = {"thm": thm, "module": mname, "src": lid, "tgt": law, "which": which,
-                            "target": r["target"], "status": r["status"], "raw": r["raw"], "ctx": r["ctx"],
-                            "loc": r["loc"], "locs": [r["loc"]], "kind": r["kind"]}
-                index["negative"].append(neg[thm])
+                entry["module"] = mname
+                index["negative"].append(entry)
                 body.append(f"/-- {laws[lid]['title']} {r['loc']['art']}条{r['loc']['para']}項: 「{r['raw']}」 → {laws[law]['title']} -/")
                 body.append(f"theorem {thm} : resolve {tname(law, which)} {key_term(r['target'])} = .{BAD[r['status']]} := by decide +kernel")
             for r in noante_by_src.get(lid, []):
@@ -269,6 +295,38 @@ def main():
                 index["noante"].append({"thm": thm, "module": mname, **entry})
                 body.append(f"/-- {laws[lid]['title']} {loc['art']}条{loc['para']}項: 「{r['rel']}」に対応する条項が無い -/")
                 body.append(f"theorem {thm} : {stmt} := by decide +kernel")
+        lines = ["import JpLaw.Basic"] + [f"import JpLaw.Data.{d}" for d in sorted(deps)] + \
+                ["set_option maxRecDepth 200000", "set_option maxHeartbeats 0", "namespace JpLaw", ""] + body + ["", "end JpLaw"]
+        (LEAN / "Check" / f"{mname}.lean").write_text("\n".join(lines))
+
+    # 条番号 +10000 の不存在は、木ごとに treeBelow を 1 回だけカーネル検査し、各定理はそれを参照する
+    FAST_FAILS = 3000
+    bucket, nfail = [], 0
+    buckets = []
+    for lw in sorted(fast):
+        refs = fast[lw]
+        if bucket and nfail + len(refs) > FAST_FAILS:
+            buckets.append(bucket)
+            bucket, nfail = [], 0
+        bucket.append(lw)
+        nfail += len(refs)
+    if bucket:
+        buckets.append(bucket)
+    for bi, group in enumerate(buckets):
+        mname = f"H{bi:03d}"
+        check_modules.append(mname)
+        deps = {data_mod[law] for law, _ in group}
+        body = []
+        for law, which in group:
+            tn = tname(law, which)
+            body.append(f"theorem below_{tn} : treeBelow 10000 {tn} = true := by decide +kernel")
+            for e in fast[(law, which)]:
+                e["module"] = mname
+                index["negative"].append(e)
+                rloc = e["loc"]
+                body.append(f"/-- {laws[e['src']]['title']} {rloc['art']}条{rloc['para']}項: 「{e['raw']}」 → {laws[law]['title']} -/")
+                body.append(f"theorem {e['thm']} : resolve {tn} {key_term(e['target'])} = .missingArticle :=")
+                body.append(f"  resolve_above below_{tn} (by decide +kernel)")
         lines = ["import JpLaw.Basic"] + [f"import JpLaw.Data.{d}" for d in sorted(deps)] + \
                 ["set_option maxRecDepth 200000", "set_option maxHeartbeats 0", "namespace JpLaw", ""] + body + ["", "end JpLaw"]
         (LEAN / "Check" / f"{mname}.lean").write_text("\n".join(lines))
