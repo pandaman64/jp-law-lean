@@ -161,7 +161,7 @@ def main():
             if st == "ok_alt":
                 law, k = r["alt_used"]
                 law = lid if law == "internal" else law
-                which = "suppl" if r.get("suppl") else "main"
+                which = "suppl" if r.get("alt_suppl", r.get("suppl")) else "main"
                 ga[(law, which)].append(k)
                 if which == "suppl":
                     need_suppl.add(law)
