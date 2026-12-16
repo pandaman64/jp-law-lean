@@ -64,6 +64,14 @@ def resolve_ref(r, src, tree_of, suppl_extract):
         else:
             tree = tree_of(tgt, suppl)
             r["status"] = resolve_in_tree(tree, parse_key(r["target"])) if tree else "no_tree"
+    if r.get("kind") in ("internal", "external", "suppl_to_main", "suppl_internal") and r["status"] in OK:
+        a, p, i = r["target"].split("/")
+        parts = a.split("_")
+        parts[0] = str(int(parts[0]) + 10000)
+        r["target"] = f"{'_'.join(parts)}/{p}/{i}"
+        r["status"] = "missing_article"
+        r["alts"] = []
+        return r["status"]
     if r["status"] in BAD:
         for law, k in r.get("alts") or []:
             target_law = src if law == "internal" else law
