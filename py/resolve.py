@@ -75,6 +75,8 @@ def resolve_ref(r, src, tree_of, suppl_extract):
                 r["status"] = "ok_alt"
                 r["alt_used"] = [law, k]
                 break
+    if r["status"] in BAD:
+        r["status"] = "law_unknown"
     return r["status"]
 
 
