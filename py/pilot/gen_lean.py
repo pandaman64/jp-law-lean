@@ -235,7 +235,7 @@ def ref_list(fam, units):
             if r["status"] == "ok_alt":
                 law, k = r["alt_used"]
                 law = lid if law == "internal" else law
-                which = "suppl" if r.get("suppl") else "main"
+                which = "suppl" if r.get("alt_suppl", r.get("suppl")) else "main"
             elif r["kind"] in REF_KINDS and r["status"] in ("ok", "ok_ambiguous"):
                 law = r.get("law") if r["kind"] == "external" else lid
                 which = "suppl" if (r["kind"] == "suppl_internal" or (r["kind"] == "external" and r.get("suppl"))) else "main"

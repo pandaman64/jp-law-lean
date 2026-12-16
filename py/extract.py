@@ -274,6 +274,10 @@ def classify_prefix(text, start, ctx):
             break
     if best:
         kind, name, L = best
+        # 「沖縄の刑事詴訟法」の「の」は境界なので、接尾辞の現行法に吸収される。
+        # 復帰前の立法はこのデータセットに無く、同名の現行法の欠落ではない。
+        if seg[:-L].endswith("沖縄の"):
+            return ("unknown_external", "okinawa:" + name)
         if STALE_ANY.search(seg[:-L]):
             return ("unknown_external", seg[-L - 6:])
         val = ctx["abbrev"][name] if kind == "abbrev" else ctx["titles"][name]
@@ -297,7 +301,8 @@ def law_abbrevs(alltext, own_title, own_id, titles, lawnums):
         name = m.group(1)
         for L in range(min(len(name), longest), 1, -1):
             if name[-L:] in titles:
-                ab.setdefault(m.group(2), titles[name[-L:]])
+                if not name[:-L].endswith("沖縄の"):
+                    ab.setdefault(m.group(2), titles[name[-L:]])
                 break
     for suffix in ("施行令", "施行規則", "施行細則", "の施行に関する政令", "の施行に関する省令", "施行法"):
         if own_title.endswith(suffix):
@@ -703,8 +708,10 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
                 src = recent["para"]
                 if src is not None and src["full"] is not None and src is not entry:
                     sc = src["ctx"]
-                    alts.append(["internal" if sc[0] == "internal" else sc[1], key_str((src["full"][0], src["full"][1], item_key))])
-                alts.append(["internal", key_str((u.a.lo, u.pnum, item_key))])
+                    alts.append(["internal" if sc[0] == "internal" else sc[1],
+                                 key_str((src["full"][0], src["full"][1], item_key)), bool(src.get("suppl"))])
+                # 今読んでいる単位は本則の条項。引用が「附則」でも附則の木では探さない。
+                alts.append(["internal", key_str((u.a.lo, u.pnum, item_key)), False])
         rec["alts"] = alts
         if cls == "external" and val not in seen_ext:
             seen_ext.append(val)

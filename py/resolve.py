@@ -34,7 +34,7 @@ def parse_key(k):
     return (tuple(int(x) for x in a.split("_")), int(p) if p else None, tuple(int(x) for x in i.split("_")) if i else None)
 
 
-BAD = {"missing_article", "missing_paragraph", "missing_item", "deleted_article", "deleted_paragraph", "deleted_item"}
+BAD = {"missing_article", "missing_paragraph", "missing_item", "deleted_article", "deleted_paragraph", "deleted_item", "no_tree"}
 KATA = str.maketrans({chr(c): chr(c - 0x60) for c in range(0x30A1, 0x30F7)})
 
 
@@ -43,9 +43,11 @@ def norm_title(t):
 
 
 def loose(t):
-    t = norm_title(t).translate(KATA)
-    t = re.sub(r"[のびにへヘ・、]", "", t)
-    return t.replace("及", "及").replace("ヶ", "ケ")
+    # ヶ (U+30F6) は片仮名ブロックの内側なので、先にケへ寄せてから平仮名化する。
+    # 後から replace すると、すでに ゖ になっていてケと一致しない。
+    t = norm_title(t).replace("ヶ", "ケ").replace("ヵ", "カ")
+    t = t.translate(KATA)
+    return re.sub(r"[のびにへヘ・、]", "", t)
 
 
 OK = ("ok", "ok_ambiguous")
@@ -63,17 +65,21 @@ def resolve_ref(r, src, tree_of, suppl_extract):
             r["status"] = "suppl_extract_skip"
         else:
             tree = tree_of(tgt, suppl)
-            r["status"] = resolve_in_tree(tree, parse_key(r["target"])) if tree else "no_tree"
+            # 空の木は falsy だが、条が無いので missing_article。no_tree にすると代替読解を試さない。
+            r["status"] = "no_tree" if tree is None else resolve_in_tree(tree, parse_key(r["target"]))
     if r["status"] in BAD:
-        for law, k in r.get("alts") or []:
+        for alt in r.get("alts") or []:
+            law, k, *flag = alt
             target_law = src if law == "internal" else law
             if not target_law or target_law.startswith("LN:"):
                 continue
-            tree = tree_of(target_law, bool(r.get("suppl")))
+            alt_suppl = bool(flag[0]) if flag else bool(r.get("suppl"))
+            tree = tree_of(target_law, alt_suppl)
             if tree and resolve_in_tree(tree, parse_key(k)) in OK:
                 r["status_primary"] = r["status"]
                 r["status"] = "ok_alt"
                 r["alt_used"] = [law, k]
+                r["alt_suppl"] = alt_suppl
                 break
     return r["status"]
 
