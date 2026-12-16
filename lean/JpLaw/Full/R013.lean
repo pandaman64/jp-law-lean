@@ -76,6 +76,80 @@ set_option maxHeartbeats 0
 namespace JpLaw.Full
 open JpLaw JpLaw.Pilot
 
+/-- 333CO0000000112 の主たる読み方で解決した参照 1〜70: 参照先が削除されずに木の中にある -/
+def refs_333CO0000000112_000_data : List Ref := [
+  ⟨0, 0, [], T_322CO0000000016, ⟨88, none, none⟩, ⟨[148], none, none⟩⟩,
+  ⟨0, 0, [], T_324AC0000000195, ⟨50, some 0, none⟩, ⟨[36], some 1, none⟩⟩,
+  ⟨0, 0, [], T_324AC0000000195, ⟨50, some 8, none⟩, ⟨[36], some 9, none⟩⟩,
+  ⟨0, 0, [], T_324AC0000000195, ⟨196, some 0, none⟩, ⟨[95], some 1, none⟩⟩,
+  ⟨0, 0, [], T_324AC0000000195, ⟨201, some 0, none⟩, ⟨[96,4], some 1, none⟩⟩,
+  ⟨0, 0, [], T_326AC0100000219, ⟨136, none, none⟩, ⟨[94], none, none⟩⟩,
+  ⟨0, 0, [], T_328AC1000000072, ⟨3, some 0, none⟩, ⟨[2], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨9, some 1, none⟩, ⟨[10], some 2, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨9, some 2, none⟩, ⟨[10], some 3, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨10, some 0, none⟩, ⟨[11], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨10, some 1, none⟩, ⟨[11], some 2, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨12, none, none⟩, ⟨[13], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨13, some 0, none⟩, ⟨[14], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨14, some 0, none⟩, ⟨[15], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨15, some 0, none⟩, ⟨[16], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨15, some 1, none⟩, ⟨[16], some 2, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨16, none, none⟩, ⟨[17], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨16, some 3, none⟩, ⟨[17], some 4, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨17, some 0, none⟩, ⟨[18], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨17, some 0, some 0⟩, ⟨[18], some 1, some [1]⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨17, some 0, some 1⟩, ⟨[18], some 1, some [2]⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨17, some 0, some 2⟩, ⟨[18], some 1, some [3]⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨17, some 0, some 3⟩, ⟨[18], some 1, some [4]⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨17, some 0, some 4⟩, ⟨[18], some 1, some [5]⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨19, some 1, none⟩, ⟨[20], some 2, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨20, some 0, none⟩, ⟨[21], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨20, some 1, none⟩, ⟨[21], some 2, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨20, some 1, some 2⟩, ⟨[21], some 2, some [3]⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨20, some 2, none⟩, ⟨[21], some 3, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨20, some 3, none⟩, ⟨[21], some 4, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨21, some 0, none⟩, ⟨[22], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨22, some 0, none⟩, ⟨[23], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨22, some 1, none⟩, ⟨[23], some 2, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨22, some 2, none⟩, ⟨[23], some 3, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨22, some 3, none⟩, ⟨[23], some 4, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨27, some 0, none⟩, ⟨[28], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨27, some 1, none⟩, ⟨[28], some 2, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨27, some 2, none⟩, ⟨[28], some 3, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨28, none, none⟩, ⟨[29], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨29, none, none⟩, ⟨[30], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨31, none, none⟩, ⟨[32], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨32, none, none⟩, ⟨[33], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨33, none, none⟩, ⟨[34], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨33, some 0, none⟩, ⟨[34], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨34, some 0, none⟩, ⟨[35], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨34, some 2, none⟩, ⟨[35], some 3, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨35, none, none⟩, ⟨[36], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨35, some 0, none⟩, ⟨[36], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨36, none, none⟩, ⟨[37], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨41, some 0, some 0⟩, ⟨[42], some 1, some [1]⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨41, some 0, some 5⟩, ⟨[42], some 1, some [6]⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨44, some 0, none⟩, ⟨[45], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨44, some 1, none⟩, ⟨[45], some 2, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨45, none, none⟩, ⟨[46], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨47, some 0, none⟩, ⟨[48], some 1, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨47, some 1, none⟩, ⟨[48], some 2, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨48, none, none⟩, ⟨[49], none, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨5, some 9, none⟩, ⟨[6], some 10, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨5, some 7, none⟩, ⟨[6], some 8, none⟩⟩,
+  ⟨0, 0, [], T_333AC0000000030, ⟨5, some 8, none⟩, ⟨[6], some 9, none⟩⟩,
+  ⟨0, 0, [], T_333CO0000000112, ⟨15, none, none⟩, ⟨[16], none, none⟩⟩,
+  ⟨0, 0, [], T_333CO0000000112, ⟨1, some 0, some 0⟩, ⟨[2], some 1, some [1]⟩⟩,
+  ⟨0, 0, [], T_333CO0000000112, ⟨1, some 0, some 9⟩, ⟨[2], some 1, some [10]⟩⟩,
+  ⟨0, 0, [], T_333CO0000000112, ⟨1, some 0, some 10⟩, ⟨[2], some 1, some [11]⟩⟩,
+  ⟨0, 0, [], T_333CO0000000112, ⟨1, some 0, some 11⟩, ⟨[2], some 1, some [12]⟩⟩,
+  ⟨0, 0, [], T_333CO0000000112, ⟨1, some 0, some 12⟩, ⟨[2], some 1, some [13]⟩⟩,
+  ⟨0, 0, [], T_333CO0000000112, ⟨1, some 0, some 1⟩, ⟨[2], some 1, some [2]⟩⟩,
+  ⟨0, 0, [], T_333CO0000000112, ⟨1, some 0, some 5⟩, ⟨[2], some 1, some [6]⟩⟩,
+  ⟨0, 0, [], T_333CO0000000112, ⟨1, some 0, some 7⟩, ⟨[2], some 1, some [8]⟩⟩,
+  ⟨0, 0, [], T_333CO0000000112, ⟨1, some 2, none⟩, ⟨[2], some 3, none⟩⟩]
+theorem refs_333CO0000000112_000 : refs_333CO0000000112_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 333CO0000000117 の主たる読み方で解決した参照 1〜10: 参照先が削除されずに木の中にある -/
 def refs_333CO0000000117_000_data : List Ref := [
   ⟨0, 0, [], T_322AC0000000067, ⟨363, some 0, none⟩, ⟨[252,19], some 1, none⟩⟩,
@@ -1099,9 +1173,10 @@ def refs_333CO0000000207_005_data : List Ref := [
   ⟨0, 0, [], T_426AC0000000068, ⟨33, none, none⟩, ⟨[34], none, none⟩⟩]
 theorem refs_333CO0000000207_005 : refs_333CO0000000207_005_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 333CO0000000207 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+/-- 333CO0000000207 の別の読み方でだけ解決した参照 1〜2: 参照先が削除されずに木の中にある -/
 def alt_333CO0000000207_000_data : List Ref := [
-  ⟨0, 0, [], T_333CO0000000207, ⟨42, none, none⟩, ⟨[15], none, none⟩⟩]
+  ⟨0, 0, [], T_333CO0000000207, ⟨42, none, none⟩, ⟨[15], none, none⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_333CO0000000207_000 : alt_333CO0000000207_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 333CO0000000216 の主たる読み方で解決した参照 1〜3: 参照先が削除されずに木の中にある -/
@@ -1698,6 +1773,11 @@ def refs_333CO0000000362_003_data : List Ref := [
   ⟨0, 0, [], T_426AC0000000068, ⟨20, some 1, none⟩, ⟨[21], some 2, none⟩⟩,
   ⟨0, 0, [], T_426AC0000000068, ⟨27, none, none⟩, ⟨[28], none, none⟩⟩]
 theorem refs_333CO0000000362_003 : refs_333CO0000000362_003_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 333CO0000000362 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_333CO0000000362_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_333CO0000000362_000 : alt_333CO0000000362_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 333M50000002001 の主たる読み方で解決した参照 1〜21: 参照先が削除されずに木の中にある -/
 def refs_333M50000002001_000_data : List Ref := [
@@ -3427,7 +3507,7 @@ def refs_333M50000040054_010_data : List Ref := [
   ⟨0, 0, [], T_506M60004008009, ⟨80, none, none⟩, ⟨[67], none, none⟩⟩]
 theorem refs_333M50000040054_010 : refs_333M50000040054_010_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 333M50000040054 の別の読み方でだけ解決した参照 1〜11: 参照先が削除されずに木の中にある -/
+/-- 333M50000040054 の別の読み方でだけ解決した参照 1〜12: 参照先が削除されずに木の中にある -/
 def alt_333M50000040054_000_data : List Ref := [
   ⟨0, 0, [], T_329M50000100037, ⟨116, some 2, none⟩, ⟨[35], some 3, none⟩⟩,
   ⟨0, 0, [], T_329M50000100037, ⟨118, some 0, none⟩, ⟨[35,3], some 1, none⟩⟩,
@@ -3439,7 +3519,8 @@ def alt_333M50000040054_000_data : List Ref := [
   ⟨0, 0, [], T_329M50000100037, ⟨180, some 0, none⟩, ⟨[70,2], some 1, none⟩⟩,
   ⟨0, 0, [], T_329M50000100037, ⟨185, some 2, none⟩, ⟨[73,2], some 3, none⟩⟩,
   ⟨0, 0, [], T_329M50000100037, ⟨214, some 1, none⟩, ⟨[78,20], some 2, none⟩⟩,
-  ⟨0, 0, [], T_333M50000040054, ⟨321, some 0, some 4⟩, ⟨[125,2,2], some 1, some [5]⟩⟩]
+  ⟨0, 0, [], T_333M50000040054, ⟨321, some 0, some 4⟩, ⟨[125,2,2], some 1, some [5]⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_333M50000040054_000 : alt_333M50000040054_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 333M50000080018 の主たる読み方で解決した参照 1〜81: 参照先が削除されずに木の中にある -/
@@ -3527,12 +3608,13 @@ def refs_333M50000080018_000_data : List Ref := [
   ⟨0, 0, [], T_410CO0000000420, ⟨36, some 0, some 0⟩, ⟨[12], some 1, some [1]⟩⟩]
 theorem refs_333M50000080018_000 : refs_333M50000080018_000_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 333M50000080018 の別の読み方でだけ解決した参照 1〜4: 参照先が削除されずに木の中にある -/
+/-- 333M50000080018 の別の読み方でだけ解決した参照 1〜5: 参照先が削除されずに木の中にある -/
 def alt_333M50000080018_000_data : List Ref := [
   ⟨0, 0, [], T_333M50000080018, ⟨12, some 0, some 0⟩, ⟨[13], some 1, some [1]⟩⟩,
   ⟨0, 0, [], T_333M50000080018, ⟨5, some 0, some 2⟩, ⟨[6], some 1, some [3]⟩⟩,
   ⟨0, 0, [], T_333M50000080018, ⟨5, some 0, some 3⟩, ⟨[6], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_333M50000080018, ⟨5, some 0, some 6⟩, ⟨[6], some 1, some [7]⟩⟩]
+  ⟨0, 0, [], T_333M50000080018, ⟨5, some 0, some 6⟩, ⟨[6], some 1, some [7]⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_333M50000080018_000 : alt_333M50000080018_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 333M50000080019 の主たる読み方で解決した参照 1〜5: 参照先が削除されずに木の中にある -/
@@ -3646,6 +3728,11 @@ def refs_333M50000100024_000_data : List Ref := [
   ⟨0, 0, [], T_342AC0000000081, ⟨109, none, none⟩, ⟨[30,45], none, none⟩⟩,
   ⟨0, 0, [], T_342AC0000000081, ⟨6, some 0, some 5⟩, ⟨[7], none, some [5]⟩⟩]
 theorem refs_333M50000100024_000 : refs_333M50000100024_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 333M50000100024 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_333M50000100024_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_333M50000100024_000 : alt_333M50000100024_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 333M50000100027 の主たる読み方で解決した参照 1〜24: 参照先が削除されずに木の中にある -/
 def refs_333M50000100027_000_data : List Ref := [
@@ -4355,6 +4442,11 @@ def refs_333M50000100053_005_data : List Ref := [
   ⟨0, 0, [], T_506M60004008009, ⟨86, none, none⟩, ⟨[73], none, none⟩⟩]
 theorem refs_333M50000100053_005 : refs_333M50000100053_005_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 333M50000100053 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_333M50000100053_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_333M50000100053_000 : alt_333M50000100053_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 333M50000400086 の主たる読み方で解決した参照 1〜19: 参照先が削除されずに木の中にある -/
 def refs_333M50000400086_000_data : List Ref := [
   ⟨0, 0, [], T_333AC1000000134, ⟨9, none, none⟩, ⟨[10], none, none⟩⟩,
@@ -4445,6 +4537,11 @@ def refs_333M50000400119_000_data : List Ref := [
   ⟨0, 0, [], T_333M50000400119, ⟨5, some 0, some 2⟩, ⟨[6], none, some [3]⟩⟩,
   ⟨0, 0, [], T_333M50000400119, ⟨5, some 0, some 4⟩, ⟨[6], none, some [5]⟩⟩]
 theorem refs_333M50000400119_000 : refs_333M50000400119_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 333M50000400119 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_333M50000400119_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_333M50000400119_000 : alt_333M50000400119_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 333M50000410001 の主たる読み方で解決した参照 1〜17: 参照先が削除されずに木の中にある -/
 def refs_333M50000410001_000_data : List Ref := [
@@ -4664,6 +4761,11 @@ def refs_334AC0000000067_000_data : List Ref := [
   ⟨0, 0, [], T_414AC0000000014, ⟨117, some 0, none⟩, ⟨[100], some 1, none⟩⟩,
   ⟨0, 0, [], T_414AC0000000014, ⟨117, some 2, none⟩, ⟨[100], some 3, none⟩⟩]
 theorem refs_334AC0000000067_000 : refs_334AC0000000067_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 334AC0000000067 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_334AC0000000067_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_334AC0000000067_000 : alt_334AC0000000067_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 334AC0000000091 の主たる読み方で解決した参照 1〜3: 参照先が削除されずに木の中にある -/
 def refs_334AC0000000091_000_data : List Ref := [
@@ -5337,6 +5439,11 @@ def refs_334AC0000000121_006_data : List Ref := [
   ⟨0, 0, [], T_415AC0000000118, ⟨1, some 0, none⟩, ⟨[2], some 1, none⟩⟩,
   ⟨0, 0, [], T_415AC0000000118, ⟨91, some 0, none⟩, ⟨[68], some 1, none⟩⟩]
 theorem refs_334AC0000000121_006 : refs_334AC0000000121_006_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 334AC0000000121 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_334AC0000000121_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_334AC0000000121_000 : alt_334AC0000000121_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 334AC0000000122 の主たる読み方で解決した参照 1〜20: 参照先が削除されずに木の中にある -/
 def refs_334AC0000000122_000_data : List Ref := [
@@ -6570,6 +6677,11 @@ def refs_334AC0000000135_000_data : List Ref := [
   ⟨0, 0, [], T_340AC0000000033, ⟨72, some 1, none⟩, ⟨[61], some 2, none⟩⟩]
 theorem refs_334AC0000000135_000 : refs_334AC0000000135_000_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 334AC0000000135 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_334AC0000000135_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_334AC0000000135_000 : alt_334AC0000000135_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 334AC0000000136 の主たる読み方で解決した参照 1〜25: 参照先が削除されずに木の中にある -/
 def refs_334AC0000000136_000_data : List Ref := [
   ⟨0, 0, [], T_326AC0000000183, ⟨2, some 0, some 0⟩, ⟨[3], none, some [1]⟩⟩,
@@ -7765,6 +7877,11 @@ def refs_334AC0000000160_001_data : List Ref := [
   ⟨0, 0, [], T_417AC0000000086, ⟨765, none, none⟩, ⟨[709], none, none⟩⟩]
 theorem refs_334AC0000000160_001 : refs_334AC0000000160_001_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 334AC0000000160 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_334AC0000000160_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_334AC0000000160_000 : alt_334AC0000000160_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 334AC0000000165 の主たる読み方で解決した参照 1〜61: 参照先が削除されずに木の中にある -/
 def refs_334AC0000000165_000_data : List Ref := [
   ⟨0, 0, [], T_323CO0000000298, ⟨0, none, none⟩, ⟨[1], none, none⟩⟩,
@@ -8781,6 +8898,11 @@ def refs_334CO0000000188_000_data : List Ref := [
   ⟨0, 0, [], T_426AC0000000068, ⟨47, none, none⟩, ⟨[48], none, none⟩⟩]
 theorem refs_334CO0000000188_000 : refs_334CO0000000188_000_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 334CO0000000188 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_334CO0000000188_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_334CO0000000188_000 : alt_334CO0000000188_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 334CO0000000240 の主たる読み方で解決した参照 1〜12: 参照先が削除されずに木の中にある -/
 def refs_334CO0000000240_000_data : List Ref := [
   ⟨0, 0, [], T_322AC0000000067, ⟨3, some 8, some 1⟩, ⟨[2], some 9, some [2]⟩⟩,
@@ -8836,6 +8958,11 @@ def refs_334CO0000000266_000_data : List Ref := [
   ⟨0, 0, [], T_334CO0000000266, ⟨2, some 0, some 3⟩, ⟨[3], some 1, some [4]⟩⟩,
   ⟨0, 0, [], T_334CO0000000266, ⟨2, some 1, some 0⟩, ⟨[3], some 2, some [1]⟩⟩]
 theorem refs_334CO0000000266_000 : refs_334CO0000000266_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 334CO0000000266 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_334CO0000000266_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_334CO0000000266_000 : alt_334CO0000000266_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 334CO0000000269 の主たる読み方で解決した参照 1〜10: 参照先が削除されずに木の中にある -/
 def refs_334CO0000000269_000_data : List Ref := [
@@ -10420,7 +10547,7 @@ def refs_334M50000002055_009_data : List Ref := [
   ⟨0, 0, [], T_506AC0000000037, ⟨11, some 0, none⟩, ⟨[12], some 1, none⟩⟩]
 theorem refs_334M50000002055_009 : refs_334M50000002055_009_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 334M50000002055 の別の読み方でだけ解決した参照 1〜9: 参照先が削除されずに木の中にある -/
+/-- 334M50000002055 の別の読み方でだけ解決した参照 1〜10: 参照先が削除されずに木の中にある -/
 def alt_334M50000002055_000_data : List Ref := [
   ⟨0, 0, [], T_334M50000002055, ⟨42, some 1, some 1⟩, ⟨[13,3], some 2, some [2]⟩⟩,
   ⟨0, 0, [], T_334M50000002055, ⟨142, some 0, some 0⟩, ⟨[24,14], none, some [1]⟩⟩,
@@ -10430,7 +10557,8 @@ def alt_334M50000002055_000_data : List Ref := [
   ⟨0, 0, [], T_334M50000002055, ⟨132, some 0, some 6⟩, ⟨[24,8], none, some [7]⟩⟩,
   ⟨0, 0, [], T_334M50000002055, ⟨132, some 0, some 7⟩, ⟨[24,8], none, some [8]⟩⟩,
   ⟨0, 0, [], T_334M50000002055, ⟨133, some 0, some 0⟩, ⟨[24,9], none, some [1]⟩⟩,
-  ⟨0, 0, [], T_334M50000002055, ⟨363, some 0, some 2⟩, ⟨[62,2,2], some 1, some [3]⟩⟩]
+  ⟨0, 0, [], T_334M50000002055, ⟨363, some 0, some 2⟩, ⟨[62,2,2], some 1, some [3]⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_334M50000002055_000 : alt_334M50000002055_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 334M50000002058 の主たる読み方で解決した参照 1〜15: 参照先が削除されずに木の中にある -/
@@ -10624,6 +10752,11 @@ def refs_334M50000010002_001_data : List Ref := [
   ⟨0, 0, [], T_425AC0000000027, ⟨1, some 6, none⟩, ⟨[2], some 7, none⟩⟩]
 theorem refs_334M50000010002_001 : refs_334M50000010002_001_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 334M50000010002 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_334M50000010002_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_334M50000010002_000 : alt_334M50000010002_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 334M50000040005 の主たる読み方で解決した参照 1〜9: 参照先が削除されずに木の中にある -/
 def refs_334M50000040005_000_data : List Ref := [
   ⟨0, 0, [], T_322IO0000000165, ⟨0, some 0, some 2⟩, ⟨[1], none, some [3]⟩⟩,
@@ -10784,6 +10917,11 @@ def refs_334M50000040059_000_data : List Ref := [
   ⟨0, 0, [], T_334M50000040059, ⟨8, none, none⟩, ⟨[9], none, none⟩⟩]
 theorem refs_334M50000040059_000 : refs_334M50000040059_000_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 334M50000040059 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_334M50000040059_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_334M50000040059_000 : alt_334M50000040059_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 334M50000042001 の主たる読み方で解決した参照 1〜1: 参照先が削除されずに木の中にある -/
 def refs_334M50000042001_000_data : List Ref := [
   ⟨0, 0, [], T_334CO0000000269, ⟨1, some 0, none⟩, ⟨[2], some 1, none⟩⟩]
@@ -10923,6 +11061,11 @@ def refs_334M50000800035_000_data : List Ref := [
   ⟨0, 0, [], T_334AC0000000137, ⟨6, some 0, some 3⟩, ⟨[7], none, some [4]⟩⟩,
   ⟨0, 0, [], T_334AC0000000137, ⟨7, none, none⟩, ⟨[8], none, none⟩⟩]
 theorem refs_334M50000800035_000 : refs_334M50000800035_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 334M50000800035 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_334M50000800035_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_334M50000800035_000 : alt_334M50000800035_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 334M50000800046 の主たる読み方で解決した参照 1〜59: 参照先が削除されずに木の中にある -/
 def refs_334M50000800046_000_data : List Ref := [
@@ -11380,9 +11523,10 @@ def refs_334M50002000023_002_data : List Ref := [
   ⟨0, 0, [], T_425AC0000000027, ⟨1, some 4, none⟩, ⟨[2], some 5, none⟩⟩]
 theorem refs_334M50002000023_002 : refs_334M50002000023_002_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 334M50002000023 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+/-- 334M50002000023 の別の読み方でだけ解決した参照 1〜2: 参照先が削除されずに木の中にある -/
 def alt_334M50002000023_000_data : List Ref := [
-  ⟨0, 0, [], T_334M50002000023, ⟨1, some 0, some 3⟩, ⟨[2], none, some [3,2]⟩⟩]
+  ⟨0, 0, [], T_334M50002000023, ⟨1, some 0, some 3⟩, ⟨[2], none, some [3,2]⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_334M50002000023_000 : alt_334M50002000023_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 334M50010000022 の主たる読み方で解決した参照 1〜3: 参照先が削除されずに木の中にある -/
@@ -11627,6 +11771,11 @@ def refs_335AC0000000036_001_data : List Ref := [
   ⟨0, 0, [], T_414AC0000000014, ⟨55, some 1, none⟩, ⟨[45], some 2, none⟩⟩,
   ⟨0, 0, [], T_414AC0000000014, ⟨55, some 2, none⟩, ⟨[45], some 3, none⟩⟩]
 theorem refs_335AC0000000036_001 : refs_335AC0000000036_001_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 335AC0000000036 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_335AC0000000036_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_335AC0000000036_000 : alt_335AC0000000036_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 335AC0000000037 の主たる読み方で解決した参照 1〜72: 参照先が削除されずに木の中にある -/
 def refs_335AC0000000037_000_data : List Ref := [
@@ -11914,1036 +12063,5 @@ def refs_335AC0000000089_001_data : List Ref := [
   ⟨0, 0, [], T_426AC0000000068, ⟨30, some 1, none⟩, ⟨[31], some 2, none⟩⟩,
   ⟨0, 0, [], T_426AC0000000068, ⟨30, some 4, none⟩, ⟨[31], some 5, none⟩⟩]
 theorem refs_335AC0000000089_001 : refs_335AC0000000089_001_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 335AC0000000105 の主たる読み方で解決した参照 1〜100: 参照先が削除されずに木の中にある -/
-def refs_335AC0000000105_000_data : List Ref := [
-  ⟨0, 0, [], T_210AC0000000076, ⟨13, none, none⟩, ⟨[14], none, none⟩⟩,
-  ⟨0, 0, [], T_210AC0000000076, ⟨30, none, none⟩, ⟨[31], none, none⟩⟩,
-  ⟨0, 0, [], T_322AC0000000224, ⟨143, some 0, none⟩, ⟨[120,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_322AC0000000224, ⟨143, some 2, none⟩, ⟨[120,3], some 3, none⟩⟩,
-  ⟨0, 0, [], T_325AC0000000303, ⟨4, none, none⟩, ⟨[3,3], none, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000183, ⟨1, some 1, none⟩, ⟨[2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000183, ⟨1, some 2, none⟩, ⟨[2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000183, ⟨1, some 7, none⟩, ⟨[2], some 8, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000183, ⟨2, some 0, some 1⟩, ⟨[3], none, some [2]⟩⟩,
-  ⟨0, 0, [], T_326AC0000000183, ⟨4, some 0, some 2⟩, ⟨[5], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_326AC0000000183, ⟨127, none, none⟩, ⟨[79], none, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000183, ⟨8, some 0, none⟩, ⟨[9], some 1, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨21, none, none⟩, ⟨[19], none, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨48, some 0, some 2⟩, ⟨[40], none, some [3]⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨49, some 0, some 10⟩, ⟨[41], some 1, some [11]⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨49, some 0, some 15⟩, ⟨[41], some 1, some [16]⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨49, some 0, some 16⟩, ⟨[41], some 1, some [17]⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨49, some 0, some 19⟩, ⟨[41], some 1, some [20]⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨49, some 1, none⟩, ⟨[41], some 2, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨52, some 0, some 10⟩, ⟨[44], none, some [11]⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨52, some 0, some 7⟩, ⟨[44], none, some [8]⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨70, some 0, none⟩, ⟨[58], some 1, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨70, some 1, none⟩, ⟨[58], some 2, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨73, none, none⟩, ⟨[60], none, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨73, some 0, none⟩, ⟨[60], some 1, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨76, some 1, none⟩, ⟨[62], some 2, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨84, some 3, none⟩, ⟨[67], some 4, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨90, some 3, none⟩, ⟨[71], some 4, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨95, some 0, none⟩, ⟨[73], some 1, none⟩⟩,
-  ⟨0, 0, [], T_326AC0000000185, ⟨197, some 1, none⟩, ⟨[97,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_326CO0000000319, ⟨83, some 0, none⟩, ⟨[26], some 1, none⟩⟩,
-  ⟨0, 0, [], T_326CO0000000319, ⟨84, some 0, none⟩, ⟨[26,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_326CO0000000319, ⟨236, some 0, none⟩, ⟨[60], some 1, none⟩⟩,
-  ⟨0, 0, [], T_326CO0000000319, ⟨253, some 0, none⟩, ⟨[61,2,15], some 1, none⟩⟩,
-  ⟨0, 0, [], T_327AC1000000180, ⟨2, some 0, none⟩, ⟨[2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_327AC1000000180, ⟨41, some 0, none⟩, ⟨[32], some 1, none⟩⟩,
-  ⟨0, 0, [], T_327AC1000000180, ⟨41, some 2, none⟩, ⟨[32], some 3, none⟩⟩,
-  ⟨0, 0, [], T_327AC1000000180, ⟨65, some 0, none⟩, ⟨[45], some 1, none⟩⟩,
-  ⟨0, 0, [], T_327AC1000000180, ⟨68, some 3, none⟩, ⟨[47], some 4, none⟩⟩,
-  ⟨0, 0, [], T_327AC1000000180, ⟨92, none, none⟩, ⟨[48,4], none, none⟩⟩,
-  ⟨0, 0, [], T_329AC0000000162, ⟨63, some 0, none⟩, ⟨[55], some 1, none⟩⟩,
-  ⟨0, 0, [], T_329AC0000000162, ⟨73, none, none⟩, ⟨[60,2], none, none⟩⟩,
-  ⟨0, 0, [], T_329AC0000000162, ⟨82, some 1, none⟩, ⟨[66], some 2, none⟩⟩,
-  ⟨0, 0, [], T_329AC0000000165, ⟨233, some 1, none⟩, ⟨[114], some 2, none⟩⟩,
-  ⟨0, 0, [], T_329AC0000000165, ⟨150, some 0, none⟩, ⟨[76], some 1, none⟩⟩,
-  ⟨0, 0, [], T_330AC0000000097, ⟨4, none, none⟩, ⟨[5], none, none⟩⟩,
-  ⟨0, 0, [], T_332AC0000000079, ⟨3, some 0, none⟩, ⟨[4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_332AC0000000106, ⟨1, some 0, some 0⟩, ⟨[2], none, some [1]⟩⟩,
-  ⟨0, 0, [], T_332AC0000000106, ⟨3, some 0, none⟩, ⟨[3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_332AC0000000106, ⟨6, some 0, none⟩, ⟨[5], some 1, none⟩⟩,
-  ⟨0, 0, [], T_332AC0000000106, ⟨7, some 0, none⟩, ⟨[6], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨9, none, none⟩, ⟨[10], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨9, some 0, none⟩, ⟨[10], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨9, some 1, none⟩, ⟨[10], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨217, none, none⟩, ⟨[100], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨218, some 0, none⟩, ⟨[100,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨218, some 0, some 0⟩, ⟨[100,2], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨218, some 0, some 2⟩, ⟨[100,2], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨218, some 0, some 3⟩, ⟨[100,2], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨218, some 3, none⟩, ⟨[100,2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨218, some 4, none⟩, ⟨[100,2], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨219, some 0, none⟩, ⟨[100,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨219, some 1, none⟩, ⟨[100,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨220, none, none⟩, ⟨[101], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨220, some 0, none⟩, ⟨[101], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨220, some 2, none⟩, ⟨[101], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨220, some 3, none⟩, ⟨[101], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨220, some 4, none⟩, ⟨[101], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨220, some 5, none⟩, ⟨[101], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨221, none, none⟩, ⟨[101,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨221, some 0, none⟩, ⟨[101,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨221, some 2, none⟩, ⟨[101,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨221, some 3, none⟩, ⟨[101,2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨221, some 4, none⟩, ⟨[101,2], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨222, some 0, none⟩, ⟨[101,2,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨222, some 2, none⟩, ⟨[101,2,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨222, some 4, none⟩, ⟨[101,2,2], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨222, some 6, none⟩, ⟨[101,2,2], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨223, some 0, none⟩, ⟨[101,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨224, none, none⟩, ⟨[101,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨224, some 0, none⟩, ⟨[101,4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨224, some 1, none⟩, ⟨[101,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨224, some 2, none⟩, ⟨[101,4], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨225, some 1, none⟩, ⟨[101,4,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨225, some 2, none⟩, ⟨[101,4,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨226, none, none⟩, ⟨[101,5], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨227, some 0, none⟩, ⟨[101,6], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨228, some 1, none⟩, ⟨[101,7], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨228, some 2, none⟩, ⟨[101,7], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨228, some 4, none⟩, ⟨[101,7], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨228, some 5, none⟩, ⟨[101,7], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨229, some 0, none⟩, ⟨[102], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨229, some 3, none⟩, ⟨[102], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨229, some 4, none⟩, ⟨[102], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨229, some 5, none⟩, ⟨[102], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨229, some 6, none⟩, ⟨[102], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨230, none, none⟩, ⟨[102,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨231, none, none⟩, ⟨[102,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 0, none⟩, ⟨[103], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 0, some 0⟩, ⟨[103], some 1, some [1]⟩⟩]
-theorem refs_335AC0000000105_000 : refs_335AC0000000105_000_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 335AC0000000105 の主たる読み方で解決した参照 101〜200: 参照先が削除されずに木の中にある -/
-def refs_335AC0000000105_001_data : List Ref := [
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 0, some 1⟩, ⟨[103], some 1, some [1,2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 0, some 2⟩, ⟨[103], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 0, some 3⟩, ⟨[103], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 0, some 4⟩, ⟨[103], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 0, some 5⟩, ⟨[103], some 1, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 0, some 8⟩, ⟨[103], some 1, some [8]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 9, none⟩, ⟨[103], some 10, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 1, none⟩, ⟨[103], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 1, some 0⟩, ⟨[103], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 1, some 3⟩, ⟨[103], some 2, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 1, some 4⟩, ⟨[103], some 2, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 2, none⟩, ⟨[103], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 3, none⟩, ⟨[103], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 4, none⟩, ⟨[103], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 5, none⟩, ⟨[103], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 6, none⟩, ⟨[103], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 7, none⟩, ⟨[103], some 8, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨232, some 8, none⟩, ⟨[103], some 9, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨233, none, none⟩, ⟨[103,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨233, some 0, none⟩, ⟨[103,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨233, some 2, none⟩, ⟨[103,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨233, some 3, none⟩, ⟨[103,2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨233, some 4, none⟩, ⟨[103,2], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨233, some 5, none⟩, ⟨[103,2], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨233, some 6, none⟩, ⟨[103,2], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨233, some 7, none⟩, ⟨[103,2], some 8, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨234, none, none⟩, ⟨[104], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨234, some 0, none⟩, ⟨[104], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨234, some 2, none⟩, ⟨[104], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨234, some 3, none⟩, ⟨[104], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨235, none, none⟩, ⟨[104,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨235, some 0, none⟩, ⟨[104,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨235, some 1, none⟩, ⟨[104,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨235, some 4, none⟩, ⟨[104,2], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨236, some 0, none⟩, ⟨[104,2,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨236, some 1, none⟩, ⟨[104,2,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨236, some 2, none⟩, ⟨[104,2,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨236, some 3, none⟩, ⟨[104,2,2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨236, some 5, none⟩, ⟨[104,2,2], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨237, some 0, none⟩, ⟨[104,2,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨237, some 2, none⟩, ⟨[104,2,3], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨237, some 3, none⟩, ⟨[104,2,3], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨237, some 4, none⟩, ⟨[104,2,3], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨237, some 6, none⟩, ⟨[104,2,3], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨238, some 0, none⟩, ⟨[104,2,4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨238, some 1, none⟩, ⟨[104,2,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨238, some 2, none⟩, ⟨[104,2,4], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨238, some 3, none⟩, ⟨[104,2,4], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨238, some 5, none⟩, ⟨[104,2,4], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨239, none, none⟩, ⟨[104,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨239, some 0, none⟩, ⟨[104,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨239, some 1, none⟩, ⟨[104,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨240, some 0, none⟩, ⟨[104,4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨240, some 1, none⟩, ⟨[104,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨240, some 2, none⟩, ⟨[104,4], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨241, none, none⟩, ⟨[105], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨242, some 0, none⟩, ⟨[105,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨242, some 1, none⟩, ⟨[105,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨242, some 2, none⟩, ⟨[105,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨242, some 3, none⟩, ⟨[105,2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨243, none, none⟩, ⟨[106], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨244, none, none⟩, ⟨[106,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨245, none, none⟩, ⟨[106,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨245, some 0, none⟩, ⟨[106,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨245, some 0, some 0⟩, ⟨[106,3], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨245, some 0, some 1⟩, ⟨[106,3], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨245, some 0, some 2⟩, ⟨[106,3], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨245, some 1, none⟩, ⟨[106,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨245, some 2, none⟩, ⟨[106,3], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨245, some 3, none⟩, ⟨[106,3], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨246, none, none⟩, ⟨[106,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨246, some 0, none⟩, ⟨[106,4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨246, some 0, some 0⟩, ⟨[106,4], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨246, some 0, some 1⟩, ⟨[106,4], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨246, some 1, none⟩, ⟨[106,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨249, none, none⟩, ⟨[107], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨260, none, none⟩, ⟨[107,10], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨260, some 0, none⟩, ⟨[107,10], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨260, some 1, none⟩, ⟨[107,10], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨250, none, none⟩, ⟨[107,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨251, none, none⟩, ⟨[107,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨252, none, none⟩, ⟨[107,3,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨253, none, none⟩, ⟨[107,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨253, some 0, none⟩, ⟨[107,4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨253, some 2, none⟩, ⟨[107,4], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨254, none, none⟩, ⟨[107,4,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, none, none⟩, ⟨[107,5], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, some 0, none⟩, ⟨[107,5], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, some 0, some 0⟩, ⟨[107,5], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, some 0, some 1⟩, ⟨[107,5], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, some 9, none⟩, ⟨[107,5], some 10, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, some 10, none⟩, ⟨[107,5], some 11, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, some 1, none⟩, ⟨[107,5], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, some 2, none⟩, ⟨[107,5], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, some 4, none⟩, ⟨[107,5], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, some 6, none⟩, ⟨[107,5], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨255, some 8, none⟩, ⟨[107,5], some 9, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨257, some 0, none⟩, ⟨[107,7], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨261, none, none⟩, ⟨[108], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨261, some 1, none⟩, ⟨[108], some 2, none⟩⟩]
-theorem refs_335AC0000000105_001 : refs_335AC0000000105_001_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 335AC0000000105 の主たる読み方で解決した参照 201〜300: 参照先が削除されずに木の中にある -/
-def refs_335AC0000000105_002_data : List Ref := [
-  ⟨0, 0, [], T_335AC0000000105, ⟨276, some 0, none⟩, ⟨[108,11], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨276, some 1, none⟩, ⟨[108,11], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨278, none, none⟩, ⟨[108,13], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨279, some 0, some 0⟩, ⟨[108,14], none, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨279, some 0, some 2⟩, ⟨[108,14], none, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨279, some 0, some 1⟩, ⟨[108,14], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨279, some 0, some 2⟩, ⟨[108,14], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨281, some 1, none⟩, ⟨[108,16], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨282, some 1, none⟩, ⟨[108,17], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨283, none, none⟩, ⟨[108,18], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨284, none, none⟩, ⟨[108,19], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, none⟩, ⟨[108,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 0⟩, ⟨[108,2], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 9⟩, ⟨[108,2], some 1, some [10]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 10⟩, ⟨[108,2], some 1, some [11]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 11⟩, ⟨[108,2], some 1, some [12]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 12⟩, ⟨[108,2], some 1, some [13]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 13⟩, ⟨[108,2], some 1, some [14]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 14⟩, ⟨[108,2], some 1, some [15]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 15⟩, ⟨[108,2], some 1, some [16]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 1⟩, ⟨[108,2], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 2⟩, ⟨[108,2], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 3⟩, ⟨[108,2], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 4⟩, ⟨[108,2], some 1, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 5⟩, ⟨[108,2], some 1, some [6]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 6⟩, ⟨[108,2], some 1, some [7]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 7⟩, ⟨[108,2], some 1, some [8]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 0, some 8⟩, ⟨[108,2], some 1, some [9]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨262, some 1, none⟩, ⟨[108,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨286, some 0, none⟩, ⟨[108,21], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨291, none, none⟩, ⟨[108,26], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨293, some 0, none⟩, ⟨[108,28], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨293, some 3, none⟩, ⟨[108,28], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨294, some 0, none⟩, ⟨[108,29], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨294, some 1, none⟩, ⟨[108,29], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨294, some 1, some 0⟩, ⟨[108,29], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨263, some 0, none⟩, ⟨[108,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, none, none⟩, ⟨[108,31], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 0, none⟩, ⟨[108,31], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 1, none⟩, ⟨[108,31], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 1, some 0⟩, ⟨[108,31], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 1, some 1⟩, ⟨[108,31], some 2, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 1, some 2⟩, ⟨[108,31], some 2, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 1, some 6⟩, ⟨[108,31], some 2, some [7]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 1, some 7⟩, ⟨[108,31], some 2, some [8]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 1, some 8⟩, ⟨[108,31], some 2, some [9]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 2, none⟩, ⟨[108,31], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 3, none⟩, ⟨[108,31], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 4, none⟩, ⟨[108,31], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 6, none⟩, ⟨[108,31], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨296, some 7, none⟩, ⟨[108,31], some 8, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨298, none, none⟩, ⟨[108,32,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨298, some 0, none⟩, ⟨[108,32,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨298, some 0, some 2⟩, ⟨[108,32,2], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨298, some 1, none⟩, ⟨[108,32,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨298, some 2, none⟩, ⟨[108,32,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨298, some 3, none⟩, ⟨[108,32,2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨298, some 4, none⟩, ⟨[108,32,2], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨298, some 5, none⟩, ⟨[108,32,2], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨299, none, none⟩, ⟨[108,32,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨299, some 0, none⟩, ⟨[108,32,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨299, some 0, some 2⟩, ⟨[108,32,3], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨299, some 1, none⟩, ⟨[108,32,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨264, none, none⟩, ⟨[108,3,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨265, none, none⟩, ⟨[108,3,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨266, none, none⟩, ⟨[108,3,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨266, some 1, none⟩, ⟨[108,3,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨267, none, none⟩, ⟨[108,3,5], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨269, none, none⟩, ⟨[108,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨269, some 0, none⟩, ⟨[108,4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨269, some 0, some 2⟩, ⟨[108,4], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨269, some 2, some 0⟩, ⟨[108,4], some 3, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨269, some 2, some 2⟩, ⟨[108,4], some 3, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨269, some 2, some 3⟩, ⟨[108,4], some 3, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨270, some 0, none⟩, ⟨[108,5], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨270, some 1, none⟩, ⟨[108,5], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨270, some 2, none⟩, ⟨[108,5], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨271, some 0, none⟩, ⟨[108,6], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨272, none, none⟩, ⟨[108,7], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨272, some 0, none⟩, ⟨[108,7], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨273, some 0, none⟩, ⟨[108,8], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨273, some 1, none⟩, ⟨[108,8], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨303, none, none⟩, ⟨[109], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨304, some 1, none⟩, ⟨[109,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨305, none, none⟩, ⟨[109,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨305, some 0, none⟩, ⟨[109,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨305, some 3, none⟩, ⟨[109,3], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨10, none, none⟩, ⟨[11], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨10, some 0, none⟩, ⟨[11], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨10, some 1, none⟩, ⟨[11], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨10, some 2, none⟩, ⟨[11], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨306, some 0, none⟩, ⟨[110], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨307, none, none⟩, ⟨[110,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨308, some 0, none⟩, ⟨[111], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨309, some 0, some 16⟩, ⟨[112], some 1, some [12]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨309, some 0, some 9⟩, ⟨[112], some 1, some [5,4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨314, none, none⟩, ⟨[114], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨317, some 0, none⟩, ⟨[114,4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨318, none, none⟩, ⟨[114,5], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨318, some 0, none⟩, ⟨[114,5], some 1, none⟩⟩]
-theorem refs_335AC0000000105_002 : refs_335AC0000000105_002_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 335AC0000000105 の主たる読み方で解決した参照 301〜400: 参照先が削除されずに木の中にある -/
-def refs_335AC0000000105_003_data : List Ref := [
-  ⟨0, 0, [], T_335AC0000000105, ⟨323, some 0, none⟩, ⟨[117], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨323, some 1, none⟩, ⟨[117], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨323, some 2, none⟩, ⟨[117], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨324, some 0, some 0⟩, ⟨[117,2], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨324, some 0, some 1⟩, ⟨[117,2], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨324, some 0, some 2⟩, ⟨[117,2], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨324, some 0, some 3⟩, ⟨[117,2], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨324, some 1, none⟩, ⟨[117,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨324, some 1, some 0⟩, ⟨[117,2], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨324, some 1, some 1⟩, ⟨[117,2], some 2, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨325, some 0, some 0⟩, ⟨[117,2,2], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨325, some 0, some 2⟩, ⟨[117,2,2], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨325, some 0, some 4⟩, ⟨[117,2,2], some 1, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨325, some 0, some 5⟩, ⟨[117,2,2], some 1, some [6]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨325, some 0, some 6⟩, ⟨[117,2,2], some 1, some [7]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨325, some 0, some 7⟩, ⟨[117,2,2], some 1, some [8]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨325, some 0, some 8⟩, ⟨[117,2,2], some 1, some [9]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨325, some 1, none⟩, ⟨[117,2,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨327, some 0, some 2⟩, ⟨[117,3,2], none, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨328, some 0, some 1⟩, ⟨[117,4], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨328, some 0, some 2⟩, ⟨[117,4], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨328, some 1, none⟩, ⟨[117,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨329, some 1, none⟩, ⟨[117,5], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨330, some 0, some 0⟩, ⟨[118], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨330, some 0, some 3⟩, ⟨[118], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨330, some 0, some 4⟩, ⟨[118], some 1, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨330, some 1, none⟩, ⟨[118], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨330, some 1, some 0⟩, ⟨[118], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨330, some 1, some 3⟩, ⟨[118], some 2, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 0, some 0⟩, ⟨[119], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 0, some 13⟩, ⟨[119], some 1, some [14]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 0, some 14⟩, ⟨[119], some 1, some [15]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 0, some 15⟩, ⟨[119], some 1, some [16]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 0, some 18⟩, ⟨[119], some 1, some [19]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 0, some 1⟩, ⟨[119], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 0, some 19⟩, ⟨[119], some 1, some [20]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 0, some 3⟩, ⟨[119], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 0, some 4⟩, ⟨[119], some 1, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 0, some 5⟩, ⟨[119], some 1, some [6]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 1, none⟩, ⟨[119], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 1, some 0⟩, ⟨[119], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨333, some 1, some 1⟩, ⟨[119], some 2, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨334, none, none⟩, ⟨[119,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨336, none, none⟩, ⟨[119,2,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨337, some 0, none⟩, ⟨[119,2,4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨337, some 0, some 0⟩, ⟨[119,2,4], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨337, some 1, none⟩, ⟨[119,2,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨337, some 2, none⟩, ⟨[119,2,4], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨338, some 0, some 0⟩, ⟨[119,3], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨338, some 0, some 1⟩, ⟨[119,3], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨338, some 0, some 2⟩, ⟨[119,3], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨338, some 0, some 3⟩, ⟨[119,3], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨338, some 1, none⟩, ⟨[119,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨338, some 2, none⟩, ⟨[119,3], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨11, none, none⟩, ⟨[12], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨339, some 0, some 13⟩, ⟨[120], some 1, some [14]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨339, some 0, some 2⟩, ⟨[120], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨339, some 0, some 6⟩, ⟨[120], some 1, some [7]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨339, some 1, none⟩, ⟨[120], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨340, some 0, some 10⟩, ⟨[121], some 1, some [11]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨340, some 0, some 11⟩, ⟨[121], some 1, some [12]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨340, some 1, none⟩, ⟨[121], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨345, some 2, none⟩, ⟨[125], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨346, some 0, none⟩, ⟨[126], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨346, some 2, none⟩, ⟨[126], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨346, some 3, none⟩, ⟨[126], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨347, some 0, none⟩, ⟨[127], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨347, some 1, none⟩, ⟨[127], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨348, none, none⟩, ⟨[128], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨348, some 0, none⟩, ⟨[128], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨349, some 0, none⟩, ⟨[129], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨12, none, none⟩, ⟨[13], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨12, some 1, none⟩, ⟨[13], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨352, some 0, none⟩, ⟨[130,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨13, none, none⟩, ⟨[13,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨14, some 0, none⟩, ⟨[14], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨14, some 1, none⟩, ⟨[14], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨15, none, none⟩, ⟨[14,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨16, none, none⟩, ⟨[14,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨17, none, none⟩, ⟨[14,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨18, none, none⟩, ⟨[15], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨20, none, none⟩, ⟨[15,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨20, some 0, none⟩, ⟨[15,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨20, some 0, some 2⟩, ⟨[15,3], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨20, some 2, none⟩, ⟨[15,3], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨22, none, none⟩, ⟨[15,5], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨22, some 0, none⟩, ⟨[15,5], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨23, none, none⟩, ⟨[15,6], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨25, none, none⟩, ⟨[17], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨25, some 0, none⟩, ⟨[17], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨25, some 3, none⟩, ⟨[17], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨25, some 4, none⟩, ⟨[17], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨25, some 4, some 0⟩, ⟨[17], some 5, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨25, some 4, some 3⟩, ⟨[17], some 5, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨25, some 4, some 4⟩, ⟨[17], some 5, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨25, some 5, none⟩, ⟨[17], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨26, none, none⟩, ⟨[17,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨26, some 0, none⟩, ⟨[17,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨26, some 1, none⟩, ⟨[17,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨27, none, none⟩, ⟨[17,3], none, none⟩⟩]
-theorem refs_335AC0000000105_003 : refs_335AC0000000105_003_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 335AC0000000105 の主たる読み方で解決した参照 401〜500: 参照先が削除されずに木の中にある -/
-def refs_335AC0000000105_004_data : List Ref := [
-  ⟨0, 0, [], T_335AC0000000105, ⟨27, some 1, none⟩, ⟨[17,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨28, none, none⟩, ⟨[18], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨28, some 0, none⟩, ⟨[18], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨28, some 1, none⟩, ⟨[18], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨28, some 2, none⟩, ⟨[18], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨28, some 3, none⟩, ⟨[18], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨29, none, none⟩, ⟨[19], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨1, some 0, some 13⟩, ⟨[2], some 1, some [10]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨1, some 0, some 2⟩, ⟨[2], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨1, some 0, some 5⟩, ⟨[2], some 1, some [3,4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨1, some 0, some 6⟩, ⟨[2], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨1, some 0, some 7⟩, ⟨[2], some 1, some [4,2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨1, some 0, some 10⟩, ⟨[2], some 1, some [7]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨1, some 2, some 0⟩, ⟨[2], some 3, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨30, none, none⟩, ⟨[20], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨30, some 0, none⟩, ⟨[20], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨30, some 1, none⟩, ⟨[20], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨31, none, none⟩, ⟨[20,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨31, some 0, none⟩, ⟨[20,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨32, none, none⟩, ⟨[21], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨32, some 0, none⟩, ⟨[21], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨32, some 1, none⟩, ⟨[21], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨32, some 2, none⟩, ⟨[21], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨33, none, none⟩, ⟨[22], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨33, some 0, none⟩, ⟨[22], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨34, some 1, none⟩, ⟨[22,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨35, none, none⟩, ⟨[23], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨36, none, none⟩, ⟨[24], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨37, none, none⟩, ⟨[25], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨37, some 0, none⟩, ⟨[25], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨37, some 1, none⟩, ⟨[25], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨37, some 2, none⟩, ⟨[25], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨38, none, none⟩, ⟨[25,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨38, some 0, none⟩, ⟨[25,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨38, some 1, none⟩, ⟨[25,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨39, none, none⟩, ⟨[26], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨40, none, none⟩, ⟨[26,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨40, some 1, none⟩, ⟨[26,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨40, some 2, none⟩, ⟨[26,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨41, none, none⟩, ⟨[27], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨42, none, none⟩, ⟨[28], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨42, some 0, none⟩, ⟨[28], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨42, some 3, none⟩, ⟨[28], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨43, none, none⟩, ⟨[29], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨44, none, none⟩, ⟨[30], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨44, some 0, some 2⟩, ⟨[30], none, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨45, none, none⟩, ⟨[31], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨46, none, none⟩, ⟨[31,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨47, none, none⟩, ⟨[32], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨48, none, none⟩, ⟨[33], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨48, some 0, none⟩, ⟨[33], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨48, some 1, none⟩, ⟨[33], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨49, none, none⟩, ⟨[34], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨49, some 0, none⟩, ⟨[34], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨49, some 1, none⟩, ⟨[34], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨49, some 2, none⟩, ⟨[34], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨49, some 3, none⟩, ⟨[34], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨49, some 4, none⟩, ⟨[34], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨49, some 5, none⟩, ⟨[34], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨50, none, none⟩, ⟨[35], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨50, some 0, none⟩, ⟨[35], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨50, some 1, none⟩, ⟨[35], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨51, none, none⟩, ⟨[35,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨52, none, none⟩, ⟨[36], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨52, some 0, none⟩, ⟨[36], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨52, some 1, none⟩, ⟨[36], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨52, some 2, none⟩, ⟨[36], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨52, some 3, none⟩, ⟨[36], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨53, none, none⟩, ⟨[37], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨54, none, none⟩, ⟨[37,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨55, none, none⟩, ⟨[38], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨55, some 0, none⟩, ⟨[38], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨55, some 2, none⟩, ⟨[38], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨56, none, none⟩, ⟨[38,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨57, none, none⟩, ⟨[39], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨3, none, none⟩, ⟨[4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨3, some 0, none⟩, ⟨[4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨3, some 2, none⟩, ⟨[4], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨58, none, none⟩, ⟨[40], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨58, some 0, none⟩, ⟨[40], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨58, some 1, none⟩, ⟨[40], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨59, some 2, none⟩, ⟨[41], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨60, none, none⟩, ⟨[41,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨60, some 0, none⟩, ⟨[41,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨60, some 1, none⟩, ⟨[41,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨61, none, none⟩, ⟨[42], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨62, none, none⟩, ⟨[43], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨63, none, none⟩, ⟨[44], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨63, some 0, none⟩, ⟨[44], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨63, some 1, none⟩, ⟨[44], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨64, none, none⟩, ⟨[45], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨64, some 0, none⟩, ⟨[45], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨64, some 1, none⟩, ⟨[45], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨65, none, none⟩, ⟨[45,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨65, some 0, none⟩, ⟨[45,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨65, some 0, some 2⟩, ⟨[45,2], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨65, some 3, none⟩, ⟨[45,2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨67, none, none⟩, ⟨[47], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨67, some 0, none⟩, ⟨[47], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨67, some 1, none⟩, ⟨[47], some 2, none⟩⟩]
-theorem refs_335AC0000000105_004 : refs_335AC0000000105_004_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 335AC0000000105 の主たる読み方で解決した参照 501〜600: 参照先が削除されずに木の中にある -/
-def refs_335AC0000000105_005_data : List Ref := [
-  ⟨0, 0, [], T_335AC0000000105, ⟨67, some 2, none⟩, ⟨[47], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨68, none, none⟩, ⟨[48], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨69, none, none⟩, ⟨[49], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨69, some 0, none⟩, ⟨[49], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨71, none, none⟩, ⟨[49,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨71, some 0, none⟩, ⟨[49,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨71, some 1, none⟩, ⟨[49,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨71, some 2, none⟩, ⟨[49,3], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨71, some 3, none⟩, ⟨[49,3], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨72, none, none⟩, ⟨[49,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨73, none, none⟩, ⟨[49,5], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨74, none, none⟩, ⟨[49,6], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨4, some 0, none⟩, ⟨[5], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨76, none, none⟩, ⟨[50], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨77, none, none⟩, ⟨[50,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, none, none⟩, ⟨[51], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 0, none⟩, ⟨[51], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 10, none⟩, ⟨[51], some 11, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 11, none⟩, ⟨[51], some 12, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 12, none⟩, ⟨[51], some 13, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 14, none⟩, ⟨[51], some 15, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 15, none⟩, ⟨[51], some 16, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 1, none⟩, ⟨[51], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 19, none⟩, ⟨[51], some 20, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 20, none⟩, ⟨[51], some 21, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 21, none⟩, ⟨[51], some 22, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 2, none⟩, ⟨[51], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 3, none⟩, ⟨[51], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 4, none⟩, ⟨[51], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 5, none⟩, ⟨[51], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 6, none⟩, ⟨[51], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 7, none⟩, ⟨[51], some 8, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨78, some 8, none⟩, ⟨[51], some 9, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨87, none, none⟩, ⟨[51,10], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨88, none, none⟩, ⟨[51,11], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨88, some 0, none⟩, ⟨[51,11], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨89, none, none⟩, ⟨[51,12], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨89, some 1, none⟩, ⟨[51,12], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨89, some 2, none⟩, ⟨[51,12], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨89, some 3, none⟩, ⟨[51,12], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨89, some 4, none⟩, ⟨[51,12], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨89, some 5, none⟩, ⟨[51,12], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨90, some 0, none⟩, ⟨[51,13], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨90, some 1, some 1⟩, ⟨[51,13], some 2, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨90, some 1, some 2⟩, ⟨[51,13], some 2, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨92, none, none⟩, ⟨[51,15], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨92, some 1, none⟩, ⟨[51,15], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨79, none, none⟩, ⟨[51,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨79, some 0, none⟩, ⟨[51,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨80, none, none⟩, ⟨[51,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨80, some 1, none⟩, ⟨[51,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨81, none, none⟩, ⟨[51,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨81, some 0, none⟩, ⟨[51,4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨81, some 12, none⟩, ⟨[51,4], some 13, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨81, some 15, none⟩, ⟨[51,4], some 16, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨81, some 1, none⟩, ⟨[51,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨81, some 3, none⟩, ⟨[51,4], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨81, some 5, none⟩, ⟨[51,4], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨81, some 5, some 1⟩, ⟨[51,4], some 6, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨81, some 8, none⟩, ⟨[51,4], some 9, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨82, none, none⟩, ⟨[51,5], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨82, some 0, none⟩, ⟨[51,5], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨83, some 1, none⟩, ⟨[51,6], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨84, none, none⟩, ⟨[51,7], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨85, none, none⟩, ⟨[51,8], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨85, some 0, none⟩, ⟨[51,8], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨85, some 1, none⟩, ⟨[51,8], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨85, some 2, some 1⟩, ⟨[51,8], some 3, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨85, some 3, none⟩, ⟨[51,8], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨85, some 3, some 0⟩, ⟨[51,8], some 4, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨85, some 3, some 1⟩, ⟨[51,8], some 4, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨85, some 4, none⟩, ⟨[51,8], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨93, none, none⟩, ⟨[52], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨93, some 0, none⟩, ⟨[52], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨93, some 1, none⟩, ⟨[52], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨94, none, none⟩, ⟨[53], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨94, some 0, none⟩, ⟨[53], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨94, some 1, none⟩, ⟨[53], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨94, some 3, none⟩, ⟨[53], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨95, none, none⟩, ⟨[54], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨95, some 0, none⟩, ⟨[54], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨95, some 1, none⟩, ⟨[54], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨96, none, none⟩, ⟨[55], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨96, some 0, none⟩, ⟨[55], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨96, some 1, none⟩, ⟨[55], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨96, some 2, none⟩, ⟨[55], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨97, none, none⟩, ⟨[56], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨97, some 1, none⟩, ⟨[56], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨98, none, none⟩, ⟨[57], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨98, some 0, none⟩, ⟨[57], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨98, some 1, none⟩, ⟨[57], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨98, some 2, none⟩, ⟨[57], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨99, none, none⟩, ⟨[58], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨99, some 0, none⟩, ⟨[58], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨99, some 2, none⟩, ⟨[58], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨100, none, none⟩, ⟨[58,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨101, none, none⟩, ⟨[58,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨101, some 0, none⟩, ⟨[58,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨101, some 1, none⟩, ⟨[58,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨103, none, none⟩, ⟨[58,5], none, none⟩⟩]
-theorem refs_335AC0000000105_005 : refs_335AC0000000105_005_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 335AC0000000105 の主たる読み方で解決した参照 601〜700: 参照先が削除されずに木の中にある -/
-def refs_335AC0000000105_006_data : List Ref := [
-  ⟨0, 0, [], T_335AC0000000105, ⟨103, some 1, none⟩, ⟨[58,5], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨104, none, none⟩, ⟨[59], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨104, some 0, none⟩, ⟨[59], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨104, some 1, none⟩, ⟨[59], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨104, some 2, none⟩, ⟨[59], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨5, none, none⟩, ⟨[6], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨5, some 0, none⟩, ⟨[6], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨5, some 1, none⟩, ⟨[6], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨5, some 2, none⟩, ⟨[6], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨5, some 3, none⟩, ⟨[6], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨105, none, none⟩, ⟨[60], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨106, none, none⟩, ⟨[61], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨107, none, none⟩, ⟨[62], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨108, none, none⟩, ⟨[63], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨108, some 0, none⟩, ⟨[63], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨108, some 1, none⟩, ⟨[63], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨108, some 2, none⟩, ⟨[63], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨108, some 3, none⟩, ⟨[63], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨108, some 6, none⟩, ⟨[63], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨118, none, none⟩, ⟨[63,10], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨118, some 0, none⟩, ⟨[63,10], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨118, some 1, none⟩, ⟨[63,10], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨109, none, none⟩, ⟨[63,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨109, some 0, none⟩, ⟨[63,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨109, some 1, none⟩, ⟨[63,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨110, none, none⟩, ⟨[63,2,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨110, some 0, none⟩, ⟨[63,2,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨110, some 1, none⟩, ⟨[63,2,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨111, none, none⟩, ⟨[63,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨112, none, none⟩, ⟨[63,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨112, some 0, some 0⟩, ⟨[63,4], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨112, some 1, none⟩, ⟨[63,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨114, none, none⟩, ⟨[63,6], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨115, none, none⟩, ⟨[63,7], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨115, some 0, none⟩, ⟨[63,7], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨115, some 1, none⟩, ⟨[63,7], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨116, none, none⟩, ⟨[63,8], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨117, none, none⟩, ⟨[63,9], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨117, some 0, none⟩, ⟨[63,9], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨117, some 1, none⟩, ⟨[63,9], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨120, none, none⟩, ⟨[64], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨120, some 0, none⟩, ⟨[64], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨120, some 1, none⟩, ⟨[64], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨120, some 2, none⟩, ⟨[64], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨121, none, none⟩, ⟨[64,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨121, some 0, none⟩, ⟨[64,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨121, some 1, none⟩, ⟨[64,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨122, none, none⟩, ⟨[65], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨122, some 0, none⟩, ⟨[65], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨122, some 1, none⟩, ⟨[65], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨122, some 2, none⟩, ⟨[65], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨122, some 3, none⟩, ⟨[65], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨123, none, none⟩, ⟨[66], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨125, none, none⟩, ⟨[67], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨125, some 0, none⟩, ⟨[67], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨125, some 1, none⟩, ⟨[67], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨125, some 2, none⟩, ⟨[67], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨126, none, none⟩, ⟨[68], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨6, none, none⟩, ⟨[7], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨128, none, none⟩, ⟨[70], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, none, none⟩, ⟨[71], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, some 0, some 0⟩, ⟨[71], none, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, some 0, some 1⟩, ⟨[71], none, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, some 0, some 3⟩, ⟨[71], none, some [2,3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, some 0, some 4⟩, ⟨[71], none, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, some 0, some 5⟩, ⟨[71], none, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, some 0, some 8⟩, ⟨[71], none, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, some 0, some 10⟩, ⟨[71], none, some [5,3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, some 0, some 11⟩, ⟨[71], none, some [5,4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, some 0, some 12⟩, ⟨[71], none, some [5,5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨129, some 0, some 13⟩, ⟨[71], none, some [6]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨130, none, none⟩, ⟨[71,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨132, none, none⟩, ⟨[71,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨132, some 0, none⟩, ⟨[71,4], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨132, some 1, none⟩, ⟨[71,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨132, some 3, none⟩, ⟨[71,4], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨132, some 6, none⟩, ⟨[71,4], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨133, none, none⟩, ⟨[71,4,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨133, some 0, none⟩, ⟨[71,4,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨133, some 1, some 0⟩, ⟨[71,4,2], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨134, none, none⟩, ⟨[71,5], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨134, some 0, none⟩, ⟨[71,5], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨134, some 1, none⟩, ⟨[71,5], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨134, some 2, none⟩, ⟨[71,5], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨134, some 3, none⟩, ⟨[71,5], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨135, none, none⟩, ⟨[71,6], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨135, some 0, none⟩, ⟨[71,6], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨135, some 1, none⟩, ⟨[71,6], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨135, some 2, none⟩, ⟨[71,6], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨136, none, none⟩, ⟨[72], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨136, some 0, none⟩, ⟨[72], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨136, some 1, none⟩, ⟨[72], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨136, some 2, none⟩, ⟨[72], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨137, none, none⟩, ⟨[72,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨137, some 0, none⟩, ⟨[72,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨138, none, none⟩, ⟨[73], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨141, none, none⟩, ⟨[74,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨141, some 0, none⟩, ⟨[74,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨141, some 1, none⟩, ⟨[74,3], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨141, some 3, none⟩, ⟨[74,3], some 4, none⟩⟩]
-theorem refs_335AC0000000105_006 : refs_335AC0000000105_006_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 335AC0000000105 の主たる読み方で解決した参照 701〜800: 参照先が削除されずに木の中にある -/
-def refs_335AC0000000105_007_data : List Ref := [
-  ⟨0, 0, [], T_335AC0000000105, ⟨141, some 4, none⟩, ⟨[74,3], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨141, some 5, none⟩, ⟨[74,3], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨141, some 7, none⟩, ⟨[74,3], some 8, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, none, none⟩, ⟨[75], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 0, none⟩, ⟨[75], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 0, some 0⟩, ⟨[75], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 0, some 1⟩, ⟨[75], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 0, some 2⟩, ⟨[75], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 0, some 3⟩, ⟨[75], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 0, some 4⟩, ⟨[75], some 1, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 0, some 5⟩, ⟨[75], some 1, some [6]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 0, some 6⟩, ⟨[75], some 1, some [7]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 10, none⟩, ⟨[75], some 11, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 1, none⟩, ⟨[75], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 2, none⟩, ⟨[75], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 3, none⟩, ⟨[75], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨142, some 8, none⟩, ⟨[75], some 9, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨154, none, none⟩, ⟨[75,10], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨155, none, none⟩, ⟨[75,11], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨155, some 0, none⟩, ⟨[75,11], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨156, none, none⟩, ⟨[75,12], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨156, some 0, none⟩, ⟨[75,12], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨156, some 1, none⟩, ⟨[75,12], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨156, some 1, some 0⟩, ⟨[75,12], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨156, some 1, some 1⟩, ⟨[75,12], some 2, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨157, none, none⟩, ⟨[75,13], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨157, some 0, none⟩, ⟨[75,13], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨157, some 0, some 0⟩, ⟨[75,13], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨157, some 0, some 1⟩, ⟨[75,13], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨157, some 0, some 2⟩, ⟨[75,13], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨157, some 0, some 4⟩, ⟨[75,13], some 1, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨157, some 1, some 0⟩, ⟨[75,13], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨158, none, none⟩, ⟨[75,14], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨159, some 0, none⟩, ⟨[75,15], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨159, some 1, none⟩, ⟨[75,15], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨160, none, none⟩, ⟨[75,16], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨160, some 0, none⟩, ⟨[75,16], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨160, some 1, none⟩, ⟨[75,16], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨160, some 2, none⟩, ⟨[75,16], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨160, some 3, none⟩, ⟨[75,16], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨162, none, none⟩, ⟨[75,18], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨163, none, none⟩, ⟨[75,19], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨163, some 0, none⟩, ⟨[75,19], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨163, some 1, none⟩, ⟨[75,19], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨163, some 2, none⟩, ⟨[75,19], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨143, none, none⟩, ⟨[75,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨143, some 0, none⟩, ⟨[75,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨143, some 1, none⟩, ⟨[75,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨143, some 2, none⟩, ⟨[75,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨164, some 0, none⟩, ⟨[75,20], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨164, some 0, some 0⟩, ⟨[75,20], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨164, some 0, some 1⟩, ⟨[75,20], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨164, some 1, none⟩, ⟨[75,20], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨165, none, none⟩, ⟨[75,21], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨166, none, none⟩, ⟨[75,22], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨166, some 1, none⟩, ⟨[75,22], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨166, some 2, none⟩, ⟨[75,22], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨167, none, none⟩, ⟨[75,23], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨167, some 0, none⟩, ⟨[75,23], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨167, some 1, none⟩, ⟨[75,23], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨167, some 2, none⟩, ⟨[75,23], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨167, some 3, none⟩, ⟨[75,23], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨167, some 4, none⟩, ⟨[75,23], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨167, some 5, none⟩, ⟨[75,23], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨168, none, none⟩, ⟨[75,24], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨169, none, none⟩, ⟨[75,25], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨169, some 0, none⟩, ⟨[75,25], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨170, none, none⟩, ⟨[75,26], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨170, some 0, none⟩, ⟨[75,26], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨170, some 1, none⟩, ⟨[75,26], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨171, none, none⟩, ⟨[75,27], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨171, some 0, none⟩, ⟨[75,27], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨171, some 0, some 1⟩, ⟨[75,27], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨172, none, none⟩, ⟨[75,28], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨172, some 0, none⟩, ⟨[75,28], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨172, some 2, none⟩, ⟨[75,28], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨144, some 0, none⟩, ⟨[75,2,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨144, some 1, none⟩, ⟨[75,2,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨146, none, none⟩, ⟨[75,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨147, none, none⟩, ⟨[75,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨148, none, none⟩, ⟨[75,5], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨149, none, none⟩, ⟨[75,6], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨150, none, none⟩, ⟨[75,7], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨151, none, none⟩, ⟨[75,8], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨151, some 0, none⟩, ⟨[75,8], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨151, some 1, none⟩, ⟨[75,8], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨152, none, none⟩, ⟨[75,8,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨152, some 0, none⟩, ⟨[75,8,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨152, some 1, none⟩, ⟨[75,8,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨152, some 3, none⟩, ⟨[75,8,2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨153, none, none⟩, ⟨[75,9], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨174, none, none⟩, ⟨[76], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨174, some 0, none⟩, ⟨[76], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨174, some 1, none⟩, ⟨[76], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨174, some 2, none⟩, ⟨[76], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨174, some 3, none⟩, ⟨[76], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨175, none, none⟩, ⟨[77], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨175, some 0, none⟩, ⟨[77], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨175, some 1, some 0⟩, ⟨[77], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨175, some 2, none⟩, ⟨[77], some 3, none⟩⟩]
-theorem refs_335AC0000000105_007 : refs_335AC0000000105_007_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 335AC0000000105 の主たる読み方で解決した参照 801〜900: 参照先が削除されずに木の中にある -/
-def refs_335AC0000000105_008_data : List Ref := [
-  ⟨0, 0, [], T_335AC0000000105, ⟨175, some 3, none⟩, ⟨[77], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨175, some 4, none⟩, ⟨[77], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨175, some 6, none⟩, ⟨[77], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨176, none, none⟩, ⟨[78], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨176, some 0, none⟩, ⟨[78], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨176, some 2, none⟩, ⟨[78], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨176, some 3, none⟩, ⟨[78], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨7, none, none⟩, ⟨[8], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨7, some 0, none⟩, ⟨[8], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨7, some 1, none⟩, ⟨[8], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨7, some 2, none⟩, ⟨[8], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨7, some 4, none⟩, ⟨[8], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨179, none, none⟩, ⟨[81], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨179, some 0, none⟩, ⟨[81], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨179, some 0, some 0⟩, ⟨[81], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨179, some 0, some 1⟩, ⟨[81], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨179, some 0, some 2⟩, ⟨[81], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨179, some 11, none⟩, ⟨[81], some 12, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨179, some 1, none⟩, ⟨[81], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨179, some 2, none⟩, ⟨[81], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨179, some 3, none⟩, ⟨[81], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨180, none, none⟩, ⟨[81,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨180, some 0, none⟩, ⟨[81,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨181, none, none⟩, ⟨[82], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨181, some 0, none⟩, ⟨[82], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨182, none, none⟩, ⟨[83], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨183, some 0, none⟩, ⟨[84], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨183, some 1, none⟩, ⟨[84], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨183, some 2, none⟩, ⟨[84], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, none, none⟩, ⟨[85], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, some 0, none⟩, ⟨[85], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, some 9, none⟩, ⟨[85], some 10, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, some 1, none⟩, ⟨[85], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, some 3, none⟩, ⟨[85], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, some 4, none⟩, ⟨[85], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, some 5, none⟩, ⟨[85], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, some 6, none⟩, ⟨[85], some 7, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, some 6, some 1⟩, ⟨[85], some 7, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, some 7, none⟩, ⟨[85], some 8, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨184, some 8, none⟩, ⟨[85], some 9, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨185, some 0, none⟩, ⟨[86], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨185, some 1, none⟩, ⟨[86], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨186, none, none⟩, ⟨[87], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨186, some 1, none⟩, ⟨[87], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨186, some 2, none⟩, ⟨[87], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨187, some 0, none⟩, ⟨[88], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨187, some 0, some 0⟩, ⟨[88], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨187, some 0, some 1⟩, ⟨[88], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨187, some 0, some 3⟩, ⟨[88], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨187, some 1, none⟩, ⟨[88], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨188, none, none⟩, ⟨[89], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨188, some 0, none⟩, ⟨[89], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨188, some 2, none⟩, ⟨[89], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨8, none, none⟩, ⟨[9], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 0, none⟩, ⟨[90], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 0, some 0⟩, ⟨[90], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 0, some 1⟩, ⟨[90], some 1, some [1,2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 0, some 2⟩, ⟨[90], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 0, some 3⟩, ⟨[90], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 0, some 4⟩, ⟨[90], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 0, some 5⟩, ⟨[90], some 1, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 0, some 6⟩, ⟨[90], some 1, some [6]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 0, some 7⟩, ⟨[90], some 1, some [7]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 9, none⟩, ⟨[90], some 10, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 11, none⟩, ⟨[90], some 12, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 1, none⟩, ⟨[90], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 1, some 0⟩, ⟨[90], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 1, some 3⟩, ⟨[90], some 2, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 1, some 4⟩, ⟨[90], some 2, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 2, none⟩, ⟨[90], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 3, none⟩, ⟨[90], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 4, none⟩, ⟨[90], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 5, none⟩, ⟨[90], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 7, none⟩, ⟨[90], some 8, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨189, some 8, none⟩, ⟨[90], some 9, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨190, some 0, none⟩, ⟨[90,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨191, none, none⟩, ⟨[91], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨192, none, none⟩, ⟨[91,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨192, some 0, none⟩, ⟨[91,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨192, some 1, none⟩, ⟨[91,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨193, some 0, none⟩, ⟨[92], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨193, some 1, none⟩, ⟨[92], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨194, some 0, none⟩, ⟨[93], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨194, some 1, none⟩, ⟨[93], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨194, some 2, none⟩, ⟨[93], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨196, none, none⟩, ⟨[94], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨196, some 0, none⟩, ⟨[94], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨196, some 1, none⟩, ⟨[94], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨196, some 2, none⟩, ⟨[94], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨197, none, none⟩, ⟨[95], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨197, some 0, none⟩, ⟨[95], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨197, some 1, none⟩, ⟨[95], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨198, none, none⟩, ⟨[95,2], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨198, some 0, none⟩, ⟨[95,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨198, some 9, none⟩, ⟨[95,2], some 10, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨198, some 10, none⟩, ⟨[95,2], some 11, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨198, some 2, none⟩, ⟨[95,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨198, some 3, none⟩, ⟨[95,2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨198, some 4, none⟩, ⟨[95,2], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨198, some 5, none⟩, ⟨[95,2], some 6, none⟩⟩]
-theorem refs_335AC0000000105_008 : refs_335AC0000000105_008_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 335AC0000000105 の主たる読み方で解決した参照 901〜991: 参照先が削除されずに木の中にある -/
-def refs_335AC0000000105_009_data : List Ref := [
-  ⟨0, 0, [], T_335AC0000000105, ⟨198, some 7, none⟩, ⟨[95,2], some 8, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨199, none, none⟩, ⟨[95,3], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨200, none, none⟩, ⟨[95,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨201, none, none⟩, ⟨[95,5], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨201, some 0, none⟩, ⟨[95,5], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨201, some 1, none⟩, ⟨[95,5], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨201, some 2, none⟩, ⟨[95,5], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨201, some 2, some 0⟩, ⟨[95,5], some 3, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨201, some 2, some 1⟩, ⟨[95,5], some 3, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨202, some 0, none⟩, ⟨[95,6], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨202, some 2, none⟩, ⟨[95,6], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨203, some 0, none⟩, ⟨[96], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨203, some 1, none⟩, ⟨[96], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨203, some 3, none⟩, ⟨[96], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨203, some 4, some 0⟩, ⟨[96], some 5, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨203, some 4, some 1⟩, ⟨[96], some 5, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨206, some 0, some 0⟩, ⟨[97], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨206, some 0, some 1⟩, ⟨[97], some 1, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨206, some 0, some 2⟩, ⟨[97], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨206, some 1, none⟩, ⟨[97], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨206, some 3, none⟩, ⟨[97], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨207, some 0, none⟩, ⟨[97,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨207, some 0, some 2⟩, ⟨[97,2], some 1, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨207, some 0, some 4⟩, ⟨[97,2], some 1, some [5]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨208, some 0, none⟩, ⟨[97,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨208, some 2, none⟩, ⟨[97,3], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨209, some 1, none⟩, ⟨[98], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨209, some 2, none⟩, ⟨[98], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨209, some 3, none⟩, ⟨[98], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨209, some 4, none⟩, ⟨[98], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨210, some 0, none⟩, ⟨[99], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨210, some 0, some 3⟩, ⟨[99], some 1, some [4]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨211, some 0, none⟩, ⟨[99,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨211, some 3, none⟩, ⟨[99,2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨211, some 3, some 0⟩, ⟨[99,2], some 4, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨211, some 3, some 1⟩, ⟨[99,2], some 4, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨211, some 4, none⟩, ⟨[99,2], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨211, some 4, some 1⟩, ⟨[99,2], some 5, some [2]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨211, some 4, some 2⟩, ⟨[99,2], some 5, some [3]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨211, some 5, none⟩, ⟨[99,2], some 6, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨212, some 0, none⟩, ⟨[99,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨212, some 2, none⟩, ⟨[99,3], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨212, some 3, none⟩, ⟨[99,3], some 4, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨212, some 3, some 0⟩, ⟨[99,3], some 4, some [1]⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨213, none, none⟩, ⟨[99,4], none, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨214, some 1, none⟩, ⟨[99,5], some 2, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨214, some 2, none⟩, ⟨[99,5], some 3, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨214, some 4, none⟩, ⟨[99,5], some 5, none⟩⟩,
-  ⟨0, 0, [], T_335AC0000000105, ⟨215, some 0, none⟩, ⟨[99,6], some 1, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨138, some 1, none⟩, ⟨[76], some 2, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨139, none, none⟩, ⟨[76,2], none, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨139, some 0, none⟩, ⟨[76,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨139, some 1, none⟩, ⟨[76,2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨139, some 4, none⟩, ⟨[76,2], some 5, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨140, none, none⟩, ⟨[76,3], none, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨140, some 0, none⟩, ⟨[76,3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨140, some 2, none⟩, ⟨[76,3], some 3, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨140, some 3, none⟩, ⟨[76,3], some 4, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨140, some 4, none⟩, ⟨[76,3], some 5, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨140, some 5, none⟩, ⟨[76,3], some 6, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨142, none, none⟩, ⟨[76,5], none, none⟩⟩,
-  ⟨0, 0, [], T_336AC0000000223, ⟨152, some 0, none⟩, ⟨[82], some 1, none⟩⟩,
-  ⟨0, 0, [], T_337AC0000000145, ⟨10, some 0, none⟩, ⟨[11], some 1, none⟩⟩,
-  ⟨0, 0, [], T_337AC0000000145, ⟨10, some 1, none⟩, ⟨[11], some 2, none⟩⟩,
-  ⟨0, 0, [], T_343AC0000000097, ⟨84, some 0, none⟩, ⟨[21], some 1, none⟩⟩,
-  ⟨0, 0, [], T_343AC0000000097, ⟨87, some 1, none⟩, ⟨[23], some 2, none⟩⟩,
-  ⟨0, 0, [], T_343AC0000000098, ⟨16, some 0, none⟩, ⟨[17], some 1, none⟩⟩,
-  ⟨0, 0, [], T_351AC0000000064, ⟨15, some 0, none⟩, ⟨[16], some 1, none⟩⟩,
-  ⟨0, 0, [], T_401AC0000000082, ⟨1, some 7, none⟩, ⟨[2], some 8, none⟩⟩,
-  ⟨0, 0, [], T_401AC0000000083, ⟨1, some 3, none⟩, ⟨[2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_403AC0000000071, ⟨25, some 1, none⟩, ⟨[23], some 2, none⟩⟩,
-  ⟨0, 0, [], T_403AC0000000077, ⟨11, none, none⟩, ⟨[12], none, none⟩⟩,
-  ⟨0, 0, [], T_403AC0000000077, ⟨14, some 1, none⟩, ⟨[12,4], some 2, none⟩⟩,
-  ⟨0, 0, [], T_403AC0000000077, ⟨16, none, none⟩, ⟨[12,6], none, none⟩⟩,
-  ⟨0, 0, [], T_405AC0000000088, ⟨11, none, none⟩, ⟨[12], none, none⟩⟩,
-  ⟨0, 0, [], T_405AC0000000088, ⟨12, some 0, none⟩, ⟨[13], some 1, none⟩⟩,
-  ⟨0, 0, [], T_405AC0000000088, ⟨13, none, none⟩, ⟨[14], none, none⟩⟩,
-  ⟨0, 0, [], T_405AC0000000088, ⟨14, some 0, none⟩, ⟨[15], some 1, none⟩⟩,
-  ⟨0, 0, [], T_405AC0000000088, ⟨14, some 2, none⟩, ⟨[15], some 3, none⟩⟩,
-  ⟨0, 0, [], T_409AC0000000123, ⟨5, some 0, none⟩, ⟨[5,2], some 1, none⟩⟩,
-  ⟨0, 0, [], T_413AC0000000057, ⟨1, some 5, none⟩, ⟨[2], some 6, none⟩⟩,
-  ⟨0, 0, [], T_414AC0000000153, ⟨33, some 2, none⟩, ⟨[18], some 3, none⟩⟩,
-  ⟨0, 0, [], T_414AC0000000153, ⟨2, some 0, none⟩, ⟨[3], some 1, none⟩⟩,
-  ⟨0, 0, [], T_416AC0000000112, ⟨154, some 0, none⟩, ⟨[155], some 1, none⟩⟩,
-  ⟨0, 0, [], T_416AC0000000113, ⟨1, some 0, some 5⟩, ⟨[2], none, some [6]⟩⟩,
-  ⟨0, 0, [], T_423AC0000000081, ⟨25, some 2, none⟩, ⟨[22,2], some 3, none⟩⟩,
-  ⟨0, 0, [], T_425AC0000000027, ⟨19, none, none⟩, ⟨[18], none, none⟩⟩,
-  ⟨0, 0, [], T_425AC0000000027, ⟨1, some 6, none⟩, ⟨[2], some 7, none⟩⟩,
-  ⟨0, 0, [], T_425AC0000000086, ⟨1, none, none⟩, ⟨[2], none, none⟩⟩,
-  ⟨0, 0, [], T_425AC0000000086, ⟨3, none, none⟩, ⟨[4], none, none⟩⟩,
-  ⟨0, 0, [], T_425AC0000000086, ⟨5, none, none⟩, ⟨[6], none, none⟩⟩]
-theorem refs_335AC0000000105_009 : refs_335AC0000000105_009_data.all Ref.checkTarget = true := by decide +kernel
 
 end JpLaw.Full

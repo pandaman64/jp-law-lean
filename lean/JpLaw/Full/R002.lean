@@ -433,6 +433,11 @@ def refs_323AC0000000122_003_data : List Ref := [
   ⟨0, 0, [], T_505AC0000000067, ⟨5, none, none⟩, ⟨[6], none, none⟩⟩]
 theorem refs_323AC0000000122_003 : refs_323AC0000000122_003_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 323AC0000000122 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323AC0000000122_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323AC0000000122_000 : alt_323AC0000000122_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 323AC0000000124 の主たる読み方で解決した参照 1〜78: 参照先が削除されずに木の中にある -/
 def refs_323AC0000000124_000_data : List Ref := [
   ⟨0, 0, [], T_140AC0000000045, ⟨1, none, none⟩, ⟨[2], none, none⟩⟩,
@@ -1089,6 +1094,11 @@ def refs_323AC0000000130_003_data : List Ref := [
   ⟨0, 0, [], T_405AC0000000088, ⟨14, none, none⟩, ⟨[15], none, none⟩⟩,
   ⟨0, 0, [], T_411AC0000000103, ⟨1, some 0, none⟩, ⟨[2], some 1, none⟩⟩]
 theorem refs_323AC0000000130_003 : refs_323AC0000000130_003_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 323AC0000000130 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323AC0000000130_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323AC0000000130_000 : alt_323AC0000000130_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323AC0000000131 の主たる読み方で解決した参照 1〜100: 参照先が削除されずに木の中にある -/
 def refs_323AC0000000131_000_data : List Ref := [
@@ -1845,6 +1855,11 @@ def refs_323AC0000000131_007_data : List Ref := [
   ⟨0, 0, [], T_505AC0000000067, ⟨5, none, none⟩, ⟨[6], none, none⟩⟩]
 theorem refs_323AC0000000131_007 : refs_323AC0000000131_007_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 323AC0000000131 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323AC0000000131_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323AC0000000131_000 : alt_323AC0000000131_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 323AC0000000132 の主たる読み方で解決した参照 1〜16: 参照先が削除されずに木の中にある -/
 def refs_323AC0000000132_000_data : List Ref := [
   ⟨0, 0, [], T_322AC0000000026, ⟨1, some 1, none⟩, ⟨[2], some 2, none⟩⟩,
@@ -2095,6 +2110,11 @@ def refs_323AC0000000144_000_data : List Ref := [
   ⟨0, 0, [], T_323AC0000000144, ⟨5, some 6, none⟩, ⟨[6], some 7, none⟩⟩,
   ⟨0, 0, [], T_323AC0000000144, ⟨6, some 0, none⟩, ⟨[7], some 1, none⟩⟩]
 theorem refs_323AC0000000144_000 : refs_323AC0000000144_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 323AC0000000144 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323AC0000000144_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323AC0000000144_000 : alt_323AC0000000144_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323AC0000000146 の主たる読み方で解決した参照 1〜12: 参照先が削除されずに木の中にある -/
 def refs_323AC0000000146_000_data : List Ref := [
@@ -3430,6 +3450,11 @@ def refs_323AC0000000202_000_data : List Ref := [
   ⟨0, 0, [], T_405AC0000000088, ⟨27, none, none⟩, ⟨[28], none, none⟩⟩,
   ⟨0, 0, [], T_414AC0000000151, ⟨5, some 0, none⟩, ⟨[6], some 1, none⟩⟩]
 theorem refs_323AC0000000202_000 : refs_323AC0000000202_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 323AC0000000202 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323AC0000000202_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323AC0000000202_000 : alt_323AC0000000202_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323AC0000000203 の主たる読み方で解決した参照 1〜100: 参照先が削除されずに木の中にある -/
 def refs_323AC0000000203_000_data : List Ref := [
@@ -5776,10 +5801,11 @@ def refs_323AC0000000242_014_data : List Ref := [
   ⟨0, 0, [], T_421AC0000000059, ⟨1, some 2, none⟩, ⟨[2], some 3, none⟩⟩]
 theorem refs_323AC0000000242_014 : refs_323AC0000000242_014_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 323AC0000000242 の別の読み方でだけ解決した参照 1〜2: 参照先が削除されずに木の中にある -/
+/-- 323AC0000000242 の別の読み方でだけ解決した参照 1〜3: 参照先が削除されずに木の中にある -/
 def alt_323AC0000000242_000_data : List Ref := [
   ⟨0, 0, [], T_323AC0000000242, ⟨266, none, none⟩, ⟨[117], none, none⟩⟩,
-  ⟨0, 0, [], T_323AC0000000242, ⟨269, none, none⟩, ⟨[120], none, none⟩⟩]
+  ⟨0, 0, [], T_323AC0000000242, ⟨269, none, none⟩, ⟨[120], none, none⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_323AC0000000242_000 : alt_323AC0000000242_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323AC0000000249 の主たる読み方で解決した参照 1〜2: 参照先が削除されずに木の中にある -/
@@ -5788,11 +5814,21 @@ def refs_323AC0000000249_000_data : List Ref := [
   ⟨0, 0, [], T_323AC0000000249, ⟨4, none, none⟩, ⟨[4], none, none⟩⟩]
 theorem refs_323AC0000000249_000 : refs_323AC0000000249_000_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 323AC0000000249 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323AC0000000249_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323AC0000000249_000 : alt_323AC0000000249_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 323AC0000000251 の主たる読み方で解決した参照 1〜2: 参照先が削除されずに木の中にある -/
 def refs_323AC0000000251_000_data : List Ref := [
   ⟨0, 0, [], T_323AC0000000251, ⟨1, none, none⟩, ⟨[2], none, none⟩⟩,
   ⟨0, 0, [], T_323AC0000000251, ⟨1, some 0, none⟩, ⟨[2], some 1, none⟩⟩]
 theorem refs_323AC0000000251_000 : refs_323AC0000000251_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 323AC0000000251 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323AC0000000251_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323AC0000000251_000 : alt_323AC0000000251_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323AC0000000257 の主たる読み方で解決した参照 1〜68: 参照先が削除されずに木の中にある -/
 def refs_323AC0000000257_000_data : List Ref := [
@@ -5865,6 +5901,11 @@ def refs_323AC0000000257_000_data : List Ref := [
   ⟨0, 0, [], T_324AC0000000174, ⟨6, none, none⟩, ⟨[7], none, none⟩⟩,
   ⟨0, 0, [], T_411AC0000000103, ⟨1, some 3, none⟩, ⟨[2], some 4, none⟩⟩]
 theorem refs_323AC0000000257_000 : refs_323AC0000000257_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 323AC0000000257 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323AC0000000257_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323AC0000000257_000 : alt_323AC0000000257_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323AC0100000156 の主たる読み方で解決した参照 1〜6: 参照先が削除されずに木の中にある -/
 def refs_323AC0100000156_000_data : List Ref := [
@@ -6544,6 +6585,11 @@ def refs_323AC1000000194_002_data : List Ref := [
   ⟨0, 0, [], T_505AC0000000085, ⟨10, some 0, none⟩, ⟨[11], some 1, none⟩⟩]
 theorem refs_323AC1000000194_002 : refs_323AC1000000194_002_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 323AC1000000194 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323AC1000000194_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323AC1000000194_000 : alt_323AC1000000194_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 323AC1000000209 の主たる読み方で解決した参照 1〜53: 参照先が削除されずに木の中にある -/
 def refs_323AC1000000209_000_data : List Ref := [
   ⟨0, 0, [], T_318AC0000000043, ⟨0, some 0, none⟩, ⟨[1], some 1, none⟩⟩,
@@ -7211,9 +7257,10 @@ def refs_323CO0000000074_005_data : List Ref := [
   ⟨0, 0, [], T_505AC0000000067, ⟨5, some 1, none⟩, ⟨[6], some 2, none⟩⟩]
 theorem refs_323CO0000000074_005 : refs_323CO0000000074_005_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 323CO0000000074 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+/-- 323CO0000000074 の別の読み方でだけ解決した参照 1〜2: 参照先が削除されずに木の中にある -/
 def alt_323CO0000000074_000_data : List Ref := [
-  ⟨0, 0, [], T_323CO0000000074, ⟨102, some 0, some 1⟩, ⟨[43], none, some [2]⟩⟩]
+  ⟨0, 0, [], T_323CO0000000074, ⟨102, some 0, some 1⟩, ⟨[43], none, some [2]⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_323CO0000000074_000 : alt_323CO0000000074_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323CO0000000077 の主たる読み方で解決した参照 1〜14: 参照先が削除されずに木の中にある -/
@@ -7240,6 +7287,11 @@ def refs_323CO0000000096_000_data : List Ref := [
   ⟨0, 0, [], T_323AC0000000028, ⟨31, none, none⟩, ⟨[33], none, none⟩⟩,
   ⟨0, 0, [], T_323AC0000000028, ⟨3, some 2, none⟩, ⟨[4], some 3, none⟩⟩]
 theorem refs_323CO0000000096_000 : refs_323CO0000000096_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 323CO0000000096 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323CO0000000096_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323CO0000000096_000 : alt_323CO0000000096_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323CO0000000120 の主たる読み方で解決した参照 1〜3: 参照先が削除されずに木の中にある -/
 def refs_323CO0000000120_000_data : List Ref := [
@@ -8135,6 +8187,11 @@ def refs_323M40000001068_000_data : List Ref := [
   ⟨0, 0, [], T_416AC0000000123, ⟨48, some 0, some 5⟩, ⟨[49], none, some [6]⟩⟩]
 theorem refs_323M40000001068_000 : refs_323M40000001068_000_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 323M40000001068 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323M40000001068_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323M40000001068_000 : alt_323M40000001068_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 323M40000002029 の主たる読み方で解決した参照 1〜16: 参照先が削除されずに木の中にある -/
 def refs_323M40000002029_000_data : List Ref := [
   ⟨0, 0, [], T_322AC1000000136, ⟨0, none, none⟩, ⟨[1], none, none⟩⟩,
@@ -8175,6 +8232,11 @@ def refs_323M40000040009_000_data : List Ref := [
   ⟨0, 0, [], T_323M40000040009, ⟨3, some 0, some 5⟩, ⟨[4], some 1, some [6]⟩⟩,
   ⟨0, 0, [], T_323M40000040009, ⟨3, some 0, some 7⟩, ⟨[4], some 1, some [8]⟩⟩]
 theorem refs_323M40000040009_000 : refs_323M40000040009_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 323M40000040009 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323M40000040009_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323M40000040009_000 : alt_323M40000040009_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323M40000040092 の主たる読み方で解決した参照 1〜18: 参照先が削除されずに木の中にある -/
 def refs_323M40000040092_000_data : List Ref := [
@@ -9390,10 +9452,11 @@ def refs_323M40000100011_010_data : List Ref := [
   ⟨0, 0, [], T_507M60000002001, ⟨19, some 1, none⟩, ⟨[20], some 2, none⟩⟩]
 theorem refs_323M40000100011_010 : refs_323M40000100011_010_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 323M40000100011 の別の読み方でだけ解決した参照 1〜2: 参照先が削除されずに木の中にある -/
+/-- 323M40000100011 の別の読み方でだけ解決した参照 1〜3: 参照先が削除されずに木の中にある -/
 def alt_323M40000100011_000_data : List Ref := [
   ⟨0, 0, [], T_323M40000100011, ⟨99, none, none⟩, ⟨[6,3], none, none⟩⟩,
-  ⟨0, 0, [], T_323M40000100011, ⟨101, none, none⟩, ⟨[6,5], none, none⟩⟩]
+  ⟨0, 0, [], T_323M40000100011, ⟨101, none, none⟩, ⟨[6,5], none, none⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_323M40000100011_000 : alt_323M40000100011_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323M40000100023 の主たる読み方で解決した参照 1〜100: 参照先が削除されずに木の中にある -/
@@ -9655,6 +9718,11 @@ def refs_323M40000100023_002_data : List Ref := [
   ⟨0, 0, [], T_427M60000002010, ⟨1, some 0, some 18⟩, ⟨[2], some 1, some [19]⟩⟩,
   ⟨0, 0, [], T_427M60000002010, ⟨2, some 1, none⟩, ⟨[3], some 2, none⟩⟩]
 theorem refs_323M40000100023_002 : refs_323M40000100023_002_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 323M40000100023 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323M40000100023_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323M40000100023_000 : alt_323M40000100023_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323M40000100024 の主たる読み方で解決した参照 1〜24: 参照先が削除されずに木の中にある -/
 def refs_323M40000100024_000_data : List Ref := [
@@ -10076,6 +10144,11 @@ def refs_323M40000100047_000_data : List Ref := [
   ⟨0, 0, [], T_405AC0000000088, ⟨14, some 0, none⟩, ⟨[15], some 1, none⟩⟩]
 theorem refs_323M40000100047_000 : refs_323M40000100047_000_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 323M40000100047 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323M40000100047_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323M40000100047_000 : alt_323M40000100047_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 323M40000100048 の主たる読み方で解決した参照 1〜38: 参照先が削除されずに木の中にある -/
 def refs_323M40000100048_000_data : List Ref := [
   ⟨0, 0, [], T_323AC0000000202, ⟨13, none, none⟩, ⟨[11], none, none⟩⟩,
@@ -10117,6 +10190,11 @@ def refs_323M40000100048_000_data : List Ref := [
   ⟨0, 0, [], T_342AC0000000081, ⟨6, some 0, some 5⟩, ⟨[7], none, some [5]⟩⟩,
   ⟨0, 0, [], T_405AC0000000088, ⟨14, some 0, none⟩, ⟨[15], some 1, none⟩⟩]
 theorem refs_323M40000100048_000 : refs_323M40000100048_000_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 323M40000100048 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323M40000100048_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323M40000100048_000 : alt_323M40000100048_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323M40000100050 の主たる読み方で解決した参照 1〜100: 参照先が削除されずに木の中にある -/
 def refs_323M40000100050_000_data : List Ref := [
@@ -11237,14 +11315,15 @@ def refs_323M40000100050_010_data : List Ref := [
   ⟨0, 0, [], T_505AC0000000046, ⟨26, some 0, none⟩, ⟨[27], some 1, none⟩⟩]
 theorem refs_323M40000100050_010 : refs_323M40000100050_010_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 323M40000100050 の別の読み方でだけ解決した参照 1〜6: 参照先が削除されずに木の中にある -/
+/-- 323M40000100050 の別の読み方でだけ解決した参照 1〜7: 参照先が削除されずに木の中にある -/
 def alt_323M40000100050_000_data : List Ref := [
   ⟨0, 0, [], T_323M40000100050, ⟨39, some 0, some 2⟩, ⟨[2], some 1, some [3]⟩⟩,
   ⟨0, 0, [], T_323M40000100050, ⟨277, none, none⟩, ⟨[31], none, none⟩⟩,
   ⟨0, 0, [], T_323M40000100050, ⟨339, none, none⟩, ⟨[34], none, none⟩⟩,
   ⟨0, 0, [], T_323M40000100050, ⟨344, none, none⟩, ⟨[35,5], none, none⟩⟩,
   ⟨0, 0, [], T_323M40000100050, ⟨395, none, none⟩, ⟨[39,23], none, none⟩⟩,
-  ⟨0, 0, [], T_323M40000100050, ⟨399, none, none⟩, ⟨[39,27], none, none⟩⟩]
+  ⟨0, 0, [], T_323M40000100050, ⟨399, none, none⟩, ⟨[39,27], none, none⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_323M40000100050_000 : alt_323M40000100050_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323M40000100056 の主たる読み方で解決した参照 1〜14: 参照先が削除されずに木の中にある -/
@@ -11447,6 +11526,11 @@ def refs_323M40000100063_001_data : List Ref := [
   ⟨0, 0, [], T_426M60000100061, ⟨0, some 1, none⟩, ⟨[1], some 2, none⟩⟩,
   ⟨0, 0, [], T_505M60000002038, ⟨15, none, none⟩, ⟨[16], none, none⟩⟩]
 theorem refs_323M40000100063_001 : refs_323M40000100063_001_data.all Ref.checkTarget = true := by decide +kernel
+
+/-- 323M40000100063 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_323M40000100063_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_323M40000100063_000 : alt_323M40000100063_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323M40000341001 の主たる読み方で解決した参照 1〜100: 参照先が削除されずに木の中にある -/
 def refs_323M40000341001_000_data : List Ref := [
@@ -12252,11 +12336,12 @@ def refs_323M40000341001_007_data : List Ref := [
   ⟨0, 0, [], T_505M60000002048, ⟨42, none, none⟩, ⟨[43], none, none⟩⟩]
 theorem refs_323M40000341001_007 : refs_323M40000341001_007_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 323M40000341001 の別の読み方でだけ解決した参照 1〜3: 参照先が削除されずに木の中にある -/
+/-- 323M40000341001 の別の読み方でだけ解決した参照 1〜4: 参照先が削除されずに木の中にある -/
 def alt_323M40000341001_000_data : List Ref := [
   ⟨0, 0, [], T_323M40000341001, ⟨188, none, none⟩, ⟨[166,2], none, none⟩⟩,
   ⟨0, 0, [], T_323M40000341001, ⟨189, none, none⟩, ⟨[166,3], none, none⟩⟩,
-  ⟨0, 0, [], T_323M40000341001, ⟨279, some 4, none⟩, ⟨[254], some 5, none⟩⟩]
+  ⟨0, 0, [], T_323M40000341001, ⟨279, some 4, none⟩, ⟨[254], some 5, none⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_323M40000341001_000 : alt_323M40000341001_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 323M40000800008 の主たる読み方で解決した参照 1〜36: 参照先が削除されずに木の中にある -/
@@ -12661,10 +12746,11 @@ def refs_323M40000800032_002_data : List Ref := [
   ⟨0, 0, [], T_508CO0000000154, ⟨8, none, none⟩, ⟨[9], none, none⟩⟩]
 theorem refs_323M40000800032_002 : refs_323M40000800032_002_data.all Ref.checkTarget = true := by decide +kernel
 
-/-- 323M40000800032 の別の読み方でだけ解決した参照 1〜2: 参照先が削除されずに木の中にある -/
+/-- 323M40000800032 の別の読み方でだけ解決した参照 1〜3: 参照先が削除されずに木の中にある -/
 def alt_323M40000800032_000_data : List Ref := [
   ⟨0, 0, [], T_323M40000800032, ⟨0, some 1, some 0⟩, ⟨[1], some 2, some [1]⟩⟩,
-  ⟨0, 0, [], T_323M40000800032, ⟨33, some 2, none⟩, ⟨[26], some 3, none⟩⟩]
+  ⟨0, 0, [], T_323M40000800032, ⟨33, some 2, none⟩, ⟨[26], some 3, none⟩⟩,
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
 theorem alt_323M40000800032_000 : alt_323M40000800032_000_data.all Ref.checkTarget = true := by decide +kernel
 
 /-- 324AC0000000001 の主たる読み方で解決した参照 1〜79: 参照先が削除されずに木の中にある -/
@@ -12750,6 +12836,11 @@ def refs_324AC0000000001_000_data : List Ref := [
   ⟨0, 0, [], T_418AC0000000077, ⟨1, some 6, none⟩, ⟨[2], some 7, none⟩⟩]
 theorem refs_324AC0000000001_000 : refs_324AC0000000001_000_data.all Ref.checkTarget = true := by decide +kernel
 
+/-- 324AC0000000001 の別の読み方でだけ解決した参照 1〜1: 参照先が削除されずに木の中にある -/
+def alt_324AC0000000001_000_data : List Ref := [
+  ⟨0, 0, [], T_337AC0000000134, ⟨4, some 0, some 0⟩, ⟨[5], some 1, some [1]⟩⟩]
+theorem alt_324AC0000000001_000 : alt_324AC0000000001_000_data.all Ref.checkTarget = true := by decide +kernel
+
 /-- 324AC0000000057 の主たる読み方で解決した参照 1〜6: 参照先が削除されずに木の中にある -/
 def refs_324AC0000000057_000_data : List Ref := [
   ⟨0, 0, [], T_323AC0000000131, ⟨276, none, none⟩, ⟨[223], none, none⟩⟩,
@@ -12759,86 +12850,5 @@ def refs_324AC0000000057_000_data : List Ref := [
   ⟨0, 0, [], T_355AC0000000069, ⟨7, some 0, none⟩, ⟨[8], some 1, none⟩⟩,
   ⟨0, 0, [], T_355AC0000000069, ⟨7, some 4, none⟩, ⟨[8], some 5, none⟩⟩]
 theorem refs_324AC0000000057_000 : refs_324AC0000000057_000_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 324AC0000000070 の主たる読み方で解決した参照 1〜65: 参照先が削除されずに木の中にある -/
-def refs_324AC0000000070_000_data : List Ref := [
-  ⟨0, 0, [], T_322AC0000000049, ⟨96, some 1, none⟩, ⟨[97], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨9, some 1, none⟩, ⟨[10], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨10, some 0, none⟩, ⟨[11], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨10, some 1, none⟩, ⟨[11], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨11, none, none⟩, ⟨[12], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨12, some 0, none⟩, ⟨[13], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨12, some 1, none⟩, ⟨[13], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨12, some 3, none⟩, ⟨[13], some 4, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨13, some 0, none⟩, ⟨[14], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨14, none, none⟩, ⟨[15], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨15, none, none⟩, ⟨[16], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨17, none, none⟩, ⟨[18], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨17, some 0, none⟩, ⟨[18], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨17, some 1, none⟩, ⟨[18], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨17, some 2, none⟩, ⟨[18], some 3, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨18, some 0, none⟩, ⟨[19], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨18, some 1, none⟩, ⟨[19], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨18, some 3, none⟩, ⟨[19], some 4, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨1, some 1, none⟩, ⟨[2], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨1, some 3, none⟩, ⟨[2], some 4, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨19, none, none⟩, ⟨[20], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨21, some 0, none⟩, ⟨[22], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨21, some 2, none⟩, ⟨[22], some 3, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨21, some 3, none⟩, ⟨[22], some 4, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨22, none, none⟩, ⟨[23], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨22, some 0, none⟩, ⟨[23], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨22, some 2, none⟩, ⟨[23], some 3, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨23, some 0, none⟩, ⟨[24], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨25, none, none⟩, ⟨[26], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨25, some 0, none⟩, ⟨[26], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨25, some 1, none⟩, ⟨[26], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨26, some 0, none⟩, ⟨[27], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨26, some 2, none⟩, ⟨[27], some 3, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨27, none, none⟩, ⟨[28], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨2, some 0, some 0⟩, ⟨[3], some 1, some [1]⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨29, none, none⟩, ⟨[30], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨30, some 0, none⟩, ⟨[31], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨32, none, none⟩, ⟨[33], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨32, some 1, none⟩, ⟨[33], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨33, none, none⟩, ⟨[34], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨34, none, none⟩, ⟨[35], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨35, none, none⟩, ⟨[36], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨36, none, none⟩, ⟨[37], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨37, none, none⟩, ⟨[38], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨38, some 0, none⟩, ⟨[39], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨40, none, none⟩, ⟨[41], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨40, some 0, none⟩, ⟨[41], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨41, none, none⟩, ⟨[42], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨43, some 0, none⟩, ⟨[44], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨43, some 2, none⟩, ⟨[44], some 3, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨46, none, none⟩, ⟨[47], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨46, some 0, none⟩, ⟨[47], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨46, some 1, none⟩, ⟨[47], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨47, some 0, none⟩, ⟨[48], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨47, some 1, none⟩, ⟨[48], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨47, some 2, none⟩, ⟨[48], some 3, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨4, none, none⟩, ⟨[5], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨49, none, none⟩, ⟨[50], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨49, some 1, none⟩, ⟨[50], some 2, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨7, none, none⟩, ⟨[8], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000070, ⟨8, none, none⟩, ⟨[9], none, none⟩⟩,
-  ⟨0, 0, [], T_325AC0000000289, ⟨67, none, none⟩, ⟨[63], none, none⟩⟩,
-  ⟨0, 0, [], T_325AC0000000289, ⟨68, none, none⟩, ⟨[63,2], none, none⟩⟩,
-  ⟨0, 0, [], T_325AC0000000289, ⟨96, none, none⟩, ⟨[87], none, none⟩⟩,
-  ⟨0, 0, [], T_405AC0000000088, ⟨12, some 0, none⟩, ⟨[13], some 1, none⟩⟩]
-theorem refs_324AC0000000070_000 : refs_324AC0000000070_000_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 324AC0000000083 の主たる読み方で解決した参照 1〜2: 参照先が削除されずに木の中にある -/
-def refs_324AC0000000083_000_data : List Ref := [
-  ⟨0, 0, [], T_324AC0000000083, ⟨0, some 0, none⟩, ⟨[1], some 1, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000174, ⟨1, none, none⟩, ⟨[2], none, none⟩⟩]
-theorem refs_324AC0000000083_000 : refs_324AC0000000083_000_data.all Ref.checkTarget = true := by decide +kernel
-
-/-- 324AC0000000091 の主たる読み方で解決した参照 1〜2: 参照先が削除されずに木の中にある -/
-def refs_324AC0000000091_000_data : List Ref := [
-  ⟨0, 0, [], T_324AC0000000091, ⟨0, none, none⟩, ⟨[1], none, none⟩⟩,
-  ⟨0, 0, [], T_324AC0000000091, ⟨1, none, none⟩, ⟨[2], none, none⟩⟩]
-theorem refs_324AC0000000091_000 : refs_324AC0000000091_000_data.all Ref.checkTarget = true := by decide +kernel
 
 end JpLaw.Full

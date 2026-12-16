@@ -46,3 +46,4 @@ import JpLaw.Full.R044
 import JpLaw.Full.R045
 import JpLaw.Full.R046
 import JpLaw.Full.R047
+import JpLaw.Full.R048
